@@ -33,7 +33,7 @@ function App() {
       <div className="bottomHeader">
         <div className="bottom-part1">
           <div className="logoDiv">
-            <img id="logo" src="public/logo.svg" alt="" />
+            <img id="logo" src="https://www.ucom.am/images/main_logo.svg" alt="" />
           </div>
           <div className="bottom-part1-textes">
             <div className="forHome">
