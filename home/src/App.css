@@ -280,3 +280,99 @@
   align-items: center;
   gap: 10px;
 }
+
+.lvlUpTitle{
+  height: 30px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #6dbd11;
+  border-radius: 20px 20px 0px 0px;
+  color: white;
+  padding: 20px;
+}
+
+.lvlUpCard1{
+  width: 331px;
+  border-radius: 20px;
+  transition: .3s;
+  padding: 10px;
+}
+
+.lvlUpCard1:hover{
+  box-shadow: 0px 0px 20px 0px;
+  transition: .3s;
+}
+
+.icons{
+  color: #6dbd11;
+  font-size: 20px;
+}
+
+.wifiText{
+  color: gray;
+}
+
+.gb{
+  color: black;
+}
+
+.iconsAndText{
+  display: flex;
+  gap: 10px;
+  margin: 10px;
+}
+
+.uplayLogo{
+  width: 30px;
+  height: 30px;
+}
+
+.uplayspan{
+  color: #6dbd11;
+}
+
+.price{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-top: 130px;
+}
+
+.price2{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-top: 100px;
+}
+
+.price3{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+.more{
+  margin-top: 15px;
+  color: gray;
+}
+
+.joinBtn{
+  width: 300px;
+  height: 60px;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  background-color: #7ce00b;
+  font-size: 18px;
+  transition: .3s;
+}
+
+.joinBtn:hover{
+  background-color: #91ff14;
+  transition: .3s;
+}
+
+.btn{
+  display: flex;
+  justify-content: center;
+}
