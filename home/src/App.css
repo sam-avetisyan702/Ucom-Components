@@ -258,3 +258,12 @@
   padding-left: 10px;
   padding-right: 10px;
 }
+
+#contentImg{
+  width: 100%;
+  border-radius: 20px;
+}
+
+.contentImgDiv{
+  padding: 20px;
+}
