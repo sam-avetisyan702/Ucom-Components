@@ -38,15 +38,21 @@ function App() {
           </div>
           <div className="bottom-part1-textes">
             <div className="forHome">
-              <a href="#" className="forHomeTextes">Տան համար</a>
+              <a href="#" className="forHomeTextes">
+                Տան համար
+              </a>
               <i className="fa-solid fa-angle-down angleicon"></i>
             </div>
             <div className="mobileConnection">
-              <a href="#" className="mobileConnectionTextes">Շարժական կապ</a>
+              <a href="#" className="mobileConnectionTextes">
+                Շարժական կապ
+              </a>
               <i className="fa-solid fa-angle-down angleicon"></i>
             </div>
             <div className="roaming">
-              <a href="#" className="roumingTextes">Ռոումինգ</a>
+              <a href="#" className="roumingTextes">
+                Ռոումինգ
+              </a>
             </div>
             <div className="div5G">
               <a href="#" className="text5G">
@@ -95,29 +101,108 @@ function App() {
         <h2 className="lvlUpTitle">Level Up+ 3000</h2>
         <div className="iconsAndText">
           <i className="fa-solid fa-earth-africa icons"></i>
-          <p className="wifiText"><span className='gb'><b>30 ԳԲ</b></span> ինտերնետ</p>
+          <p className="wifiText">
+            <span className="gb">
+              <b>30 ԳԲ</b>
+            </span>
+            ինտերնետ
+          </p>
         </div>
         <div className="iconsAndText">
           <i className="fa-solid fa-mobile icons"></i>
-          <p className="wifiText"><span className='gb'><b>1500</b></span> րոպե</p>
+          <p className="wifiText">
+            <span className="gb">
+              <b>1500</b>
+            </span>
+            րոպե
+          </p>
         </div>
         <div className="iconsAndText">
           <i className="fa-regular fa-comment icons"></i>
-          <p className="wifiText"><span className='gb'><b>300</b></span> SMS</p>
+          <p className="wifiText">
+            <span className="gb">
+              <b>300</b>
+            </span>
+            SMS
+          </p>
         </div>
         <div className="iconsAndText">
           <img src="/uplay.png" alt="" className="uplayLogo" />
           <p className="wifiText">
-            <span className='gb'><b>35</b></span> հեռուստաալիք՝ <br />
+            <span className="gb">
+              <b>35</b>
+            </span>
+            հեռուստաալիք՝ <br />
             <span className="uplayspan">Uplay հարթակում</span>
           </p>
         </div>
         <div className="price">
-          <h1 className='priceText'>3 000֏</h1>
-          <p className="more"><b>Ավելին</b></p>
+          <h1 className="priceText">3 000֏</h1>
+          <p className="more">
+            <b>Ավելին</b>
+          </p>
         </div>
         <div className="btn">
-          <button className='joinBtn'><b>Միանալ</b></button>
+          <button className="joinBtn">
+            <b>Միանալ</b>
+          </button>
+        </div>
+      </div>
+      <div className="lvlUpCard1">
+        <h2 className="lvlUpTitle">Level Up+ 4000</h2>
+
+        <div className="iconsAndText">
+          <i className="fa-solid fa-earth-africa icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>Անսահմանափակ</b>
+            </span>
+            ինտերնետ
+          </p>
+        </div>
+
+        <div className="iconsAndText">
+          <i className="fa-solid fa-mobile icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>700</b>
+            </span>
+            րոպե
+          </p>
+        </div>
+
+        <div className="iconsAndText">
+          <i className="fa-regular fa-comment icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>300</b>
+            </span>
+            SMS
+          </p>
+        </div>
+
+        <div className="iconsAndText">
+          <img src="/uplay.png" alt="uplay" className="uplayLogo" />
+          <p className="wifiText">
+            <span className="gb">
+              <b>35</b>
+            </span>
+            հեռուստաալիք՝ <br />
+            <span className="uplayspan">Uplay հարթակում</span>
+          </p>
+        </div>
+
+        <div className="price">
+          <h1 className="priceText">4 000֏</h1>
+          <p className="more">
+            <b>Ավելին</b>
+          </p>
+        </div>
+
+        <div className="btn">
+          <button className="joinBtn">
+            <b>Միանալ</b>
+          </button>
         </div>
       </div>
     </>
