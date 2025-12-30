@@ -12,11 +12,11 @@ function App() {
         </div>
         <div className="top-part2">
           <div className="phoneNumber">
-            <i class="fa-solid fa-phone icon"></i>
+            <i className="fa-solid fa-phone icon"></i>
             <p className="phoneNumberText">444 | 011 444 444</p>
           </div>
           <div className="help">
-            <i class="fa-solid fa-question"></i>
+            <i className="fa-solid fa-question"></i>
             <p className="helpText">Օգնություն</p>
           </div>
           <div className="entry">
