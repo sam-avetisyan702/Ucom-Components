@@ -30,6 +30,53 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="bottomHeader">
+        <div className="bottom-part1">
+          <div className="logoDiv">
+            <img id="logo" src="public/logo.svg" alt="" />
+          </div>
+          <div className="bottom-part1-textes">
+            <div className="forHome">
+              <a href="" className="forHomeTextes">
+                Տան համար
+              </a>
+              <i class="fa-solid fa-angle-down angleicon"></i>
+            </div>
+            <div className="mobileConnection">
+              <a href="" className="mobileConnectionTextes">
+                Շարժական կապ
+              </a>
+              <i class="fa-solid fa-angle-down angleicon"></i>
+            </div>
+            <div className="roaming">
+              <a href="" className="roumingTextes">
+                Ռոումինգ
+              </a>
+            </div>
+            <div className="div5G">
+              <a href="" className="text5G">
+                5G ցանց <span className="smallGreen">Նոր</span>
+              </a>
+            </div>
+            <div className="uplay">
+              <a href="" className="text5G">
+                Uplay <span className="smallGreen">Նոր</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div className="bottom-part2">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <div className="onlineShopping">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p className="onlineTextes">Առցանց խանութ</p>
+          </div>
+          <div className="pay">
+            <i class="fa-solid fa-wallet"></i>
+            <p class="payText">Վճարել</p>
+          </div>
+        </div>
+      </div>
     </>
   );
 }
