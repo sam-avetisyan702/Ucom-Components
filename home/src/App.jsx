@@ -80,6 +80,20 @@ function App() {
       <div className="contentImgDiv">
         <img id="contentImg" src="public/contentImg.webp" alt="" />
       </div>
+      <div className="imgCards">
+        <div className="cardImg">
+          <img className="img" src="public/iphone17.webp" alt="" />
+        </div>
+        <div className="cardImg">
+          <img className="img" src="public/honor.webp" alt="" />
+        </div>
+        <div className="cardImg">
+          <img className="img" src="public/applewatch.webp" alt="" />
+        </div>
+        <div className="cardImg">
+          <img className="img" src="public/star.webp" alt="" />
+        </div>
+      </div>
     </>
   );
 }
