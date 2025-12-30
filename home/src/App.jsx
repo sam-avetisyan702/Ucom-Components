@@ -205,6 +205,66 @@ function App() {
           </button>
         </div>
       </div>
+      <div className="lvlUpCard1">
+        <h2 className="lvlUpTitle">Level Up+ 5000</h2>
+        <div className="iconsAndText">
+          <i className="fa-solid fa-earth-africa icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>Անսահմանափակ</b>
+            </span>{" "}
+            ինտերնետ
+          </p>
+        </div>
+        <div className="iconsAndText">
+          <i className="fa-solid fa-mobile icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>3000</b>
+            </span>{" "}
+            րոպե
+          </p>
+        </div>
+        <div className="iconsAndText">
+          <i className="fa-regular fa-comment icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>1000</b>
+            </span>{" "}
+            SMS
+          </p>
+        </div>
+        <div className="iconsAndText">
+          <i className="fa-solid fa-wifi icons"></i>
+          <p className="wifiText">
+            <span className="gb">
+              <b>200մբ</b>
+            </span>{" "}
+            ռոումինգում
+          </p>
+        </div>
+        <div className="iconsAndText">
+          <img src="/uplay.png" alt="" className="uplayLogo" />
+          <p className="wifiText">
+            <span className="gb">
+              <b>35</b>
+            </span>{" "}
+            հեռուստաալիք՝ <br />
+            <span className="uplayspan">Uplay հարթակում</span>
+          </p>
+        </div>
+        <div className="price2">
+          <h1 className="priceText">5 000֏</h1>
+          <p className="more">
+            <b>Ավելին</b>
+          </p>
+        </div>
+        <div className="btn">
+          <button className="joinBtn">
+            <b>Միանալ</b>
+          </button>
+        </div>
+      </div>
     </>
   );
 }
