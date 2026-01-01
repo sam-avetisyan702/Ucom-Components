@@ -382,6 +382,23 @@ function App() {
             <img className="cardImgs" src="public/unityPack.png" alt="" />
           </div>
         </div>
+        <div className="suggestionsCard">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>Unity ընկեր</b>
+            </h1>
+            <p className="suggestionsText">
+              Unity-ի փաթեթի բաժանո՞րդ ես: Հրավիրիր <br />
+              ընկերներիդ, ընտանիքիդ անդամներին կամ <br />
+              գործընկերներիդ, և ձեզնից յուրաքանչյուրը <br />
+              կստանա 10 000 դրամ իր Unity հաշվին։
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+          <div className="part2">
+            <img className="cardImgs" src="public/hand.png" alt="" />
+          </div>
+        </div>
       </div>
     </>
   );
