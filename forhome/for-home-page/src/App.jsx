@@ -417,6 +417,22 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="unitySuperSim">
+        <div className="simPart1">
+          <img className="simImg" src="public/ucomTypes.webp" alt="" />
+        </div>
+        <div className="simPart2">
+          <h1 className="simTitle">Unity Super SIM</h1>
+          <p className="simText">
+            <b>
+              Եթե Դուք Unity սակագնային պլանի բաժանորդ եք, Ձեր մտերիմները <br />{" "}
+              հնարավորություն ունեն ձեռք բերելու սուպեր շահավետ գնով ու շատ{" "}
+              <br /> ներառումներով քարտեր։
+            </b>
+          </p>
+          <button className="moreDetailsBtn2"><b>Մանրամասն</b></button>
+        </div>
+      </div>
     </>
   );
 }

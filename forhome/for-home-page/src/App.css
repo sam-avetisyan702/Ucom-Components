@@ -501,3 +501,43 @@
   justify-content: center;
   margin-top: 100px;
 }
+
+.simImg{
+  width: 643px;
+  height: 376px;
+}
+
+.moreDetailsBtn2 {
+  padding: 20px;
+  border-radius: 15px;
+  background-color:#7ce00b;
+  border: none;
+  width: 160px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 10px;
+  cursor: pointer;
+  transition: .3s;
+  margin: 10px;
+}
+
+.moreDetailsBtn2:hover{
+  transition: .3s;
+  background-color: #98ff21;
+}
+
+.simTitle{
+  margin: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.simText{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+  margin: 20px;
+}
+
+.unitySuperSim{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+}
