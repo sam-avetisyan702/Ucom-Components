@@ -362,6 +362,26 @@ function App() {
             <img className="cardImgs" src="public/discounts.png" alt="" />
           </div>
         </div>
+        <div className="suggestionsCard">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>
+                Հատուկ առաջարկ <br /> մարզերի համար
+              </b>
+            </h1>
+            <p className="suggestionsText">
+              Մինչև 31/12/2025 Գորիս, Գավառ, Իջևան, Սևան, <br /> Արտաշատ, Նոր
+              Հաճն, Բյուրեղավան, <br /> Աշտարակ քաղաքների և Ջրվեժ գյուղի <br />{" "}
+              բաժանորդները, բաժանորդագրվելով Unity <br /> մարզային փաթեթներին 12
+              ամսով, կօգտվեն <br />
+              փաթեթից 3 ամիս անվճար։
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+          <div className="part2">
+            <img className="cardImgs" src="public/unityPack.png" alt="" />
+          </div>
+        </div>
       </div>
     </>
   );
