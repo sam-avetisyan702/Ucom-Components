@@ -1,9 +1,9 @@
-import './App.css'
+import "./App.css";
 
 function App() {
   return (
     <>
-            <div className="topHeader">
+      <div className="topHeader">
         <div className="top-part1">
           <div className="part1-textes">
             <p className="textes span1">Անհատներ</p>
@@ -78,8 +78,27 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="combineandSave">
+        <div className="combineandSaveDiv">
+          <h1 className="combineandSaveTitle">Միավորեք և խնայեք</h1>
+          <p className="combineandSaveText">
+            Ներկայացրեք առցանց հայտ՝ 1 տարով Unity-ի ցանկացած սակագնային պլանի
+            բաժանորդագրվելու համար և <br /> ստացեք 1 ամիս անվճար ծառայություն։
+          </p>
+          <div className="buttons">
+            <div className="buttons1">
+              <button className="type1">Երևան</button>
+              <button className="type2">Մարզեր</button>
+            </div>
+            <div className="buttons3">
+              <button className="type2">Unity</button>
+              <button className="type3">uHome</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

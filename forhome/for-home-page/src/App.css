@@ -258,3 +258,67 @@
   padding-left: 10px;
   padding-right: 10px;
 }
+
+.combineandSaveText{
+  color: gray;
+  font-size: 15px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.type1{
+  border: none;
+  background-color: #7ce00b;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0px;
+}
+
+.type2{
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  color: gray;
+  background-color: white;
+}
+
+.buttons1{
+  border: 1px solid #7ce00b;
+  width: 138px;
+  border-radius: 11px;
+}
+
+.buttons2{
+  border: 1px solid #7ce00b;
+  width: 113.50px;
+  border-radius: 11px;
+}
+
+.buttons{
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+
+.combineandSaveTitle{
+  margin-left: 20px;
+}
+
+.combineandSave{
+  margin-top: 50px;
+}
+
+.type3{
+  border: none;
+  background: none;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0px;
+  color: gray;
+}
+
+.buttons3{
+  border: 1px solid gainsboro;
+  width: 113.50px;
+  border-radius: 11px;
+}
