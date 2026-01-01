@@ -130,7 +130,7 @@ function App() {
               2 <span className="grayText">Super Sim</span>
             </p>
           </div>
-          <div className="cardBottomPart">
+          <div className="cardBottomPart1">
             <div className="price">
               <h1 className="priceText">8 000 ֏</h1>
               <p className="moreText">
@@ -187,7 +187,7 @@ function App() {
               2000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart">
+          <div className="cardBottomPart2">
             <div className="price">
               <h1 className="priceText">10 900 ֏</h1>
               <p className="moreText">
@@ -247,7 +247,7 @@ function App() {
               3000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart">
+          <div className="cardBottomPart3">
             <div className="price">
               <h1 className="priceText">12 500 ֏</h1>
               <p className="moreText">
@@ -309,7 +309,7 @@ function App() {
               6000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart">
+          <div className="cardBottomPart4">
             <div className="price">
               <h1 className="priceText">16 000 ֏</h1>
               <p className="moreText">
