@@ -399,6 +399,23 @@ function App() {
             <img className="cardImgs" src="public/hand.png" alt="" />
           </div>
         </div>
+        <div className="suggestionsCard">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>Premium Wi-Fi+</b>
+            </h1>
+            <p className="suggestionsText">
+              Եթե արդեն օգտվում եք Ucom-ի ֆիքսված <br /> ինտերնետ ծառայությունից
+              և ցանկանում եք <br /> տան բոլոր անկյուններում ունենալ Wi-Fi-ի{" "}
+              <br /> ավելի մեծ թողունակություն և հասանելիության, <br /> ապա
+              ակտիվացրեք նոր Premium Wi-Fi+ <br /> ծառայությունը:
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+          <div className="part2">
+            <img className="cardImgs" src="public/device.png" alt="" />
+          </div>
+        </div>
       </div>
     </>
   );
