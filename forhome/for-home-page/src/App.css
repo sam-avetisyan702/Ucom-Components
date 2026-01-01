@@ -431,3 +431,18 @@
   display: flex;
   justify-content: space-around;
 }
+
+.adSpan{
+  color: #7ce00b;
+  cursor: pointer;
+}
+
+.unityAdText{
+  font-size: 20px;
+}
+
+.unityAD{
+  margin-left: 50px;
+  margin-top: 100px;
+  border-left:7px solid #7ce00b;
+}
