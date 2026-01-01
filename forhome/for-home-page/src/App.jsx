@@ -144,6 +144,63 @@ function App() {
             </div>
           </div>
         </div>
+
+        <div className="unityCard">
+          <div className="unityTitleDiv">
+            <h1 className="unityTitle">Unity 10900</h1>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-wifi icon"></i>
+            <p className="cardText">Super Wi-Fi սարք</p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-regular fa-house icon"></i>
+            <p className="cardText">
+              300 Մբ/վ <span className="grayText">տան ինտերնետ</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <img className="uplayImg" src="public/uplay.png" alt="" />
+            <p className="cardText">
+              200+
+              <span className="grayText">
+                հեռուստաալիք՝ <br />
+                <span className="uplayText">Uplay հարթակում</span>
+              </span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-tv icon"></i>
+            <p className="cardText">
+              Անվճար <span className="grayText">Smart TV box</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-globe icon"></i>
+            <p className="cardText">
+              Անսահմանափակ <span className="grayText">ինտերնետ</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-phone icon"></i>
+            <p className="cardText">
+              2000 <span className="grayText">րոպե</span>
+            </p>
+          </div>
+          <div className="cardBottomPart">
+            <div className="price">
+              <h1 className="priceText">8 000 ֏</h1>
+              <p className="moreText">
+                <b>Ավելին</b>
+              </p>
+            </div>
+            <div className="joinBtnDiv">
+              <button className="joinBtn">
+                <b>Միանալ</b>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
