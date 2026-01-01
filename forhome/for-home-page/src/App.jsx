@@ -97,6 +97,54 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="unityCards">
+        <div className="unityCard">
+          <div className="unityTitleDiv">
+            <h1 className="unityTitle">Unity 8000</h1>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-wifi icon"></i>
+            <p className="cardText">Super Wi-Fi սարք</p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-regular fa-house icon"></i>
+            <p className="cardText">
+              200 Մբ/վ <span className="grayText">տան ինտերնետ</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-globe icon"></i>
+            <p className="cardText">
+              20 ԳԲ <span className="grayText">ինտերնետ</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-phone icon"></i>
+            <p className="cardText">
+              1000 <span className="grayText">րոպե</span>
+            </p>
+          </div>
+          <div className="packTypes">
+            <i class="fa-solid fa-sim-card icon"></i>
+            <p className="cardText">
+              2 <span className="grayText">Super Sim</span>
+            </p>
+          </div>
+          <div className="cardBottomPart">
+            <div className="price">
+              <h1 className="priceText">8 000 ֏</h1>
+              <p className="moreText">
+                <b>Ավելին</b>
+              </p>
+            </div>
+            <div className="joinBtnDiv">
+              <button className="joinBtn">
+                <b>Միանալ</b>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 }
