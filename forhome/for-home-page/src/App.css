@@ -432,17 +432,64 @@
   justify-content: space-around;
 }
 
-.adSpan{
+.adSpan {
   color: #7ce00b;
   cursor: pointer;
 }
 
-.unityAdText{
+.unityAdText {
   font-size: 20px;
 }
 
-.unityAD{
+.unityAD {
   margin-left: 50px;
   margin-top: 100px;
-  border-left:7px solid #7ce00b;
+  border-left: 7px solid #7ce00b;
+}
+
+.suggestionsTitle {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 10px;
+}
+
+.suggestionsText {
+  color: gray;
+  font-size: 18px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 10px;
+}
+
+.moreDetailsBtn {
+  padding: 20px;
+  border-radius: 15px;
+  border: 3px solid #7ce00b;
+  background: none;
+  margin: 10px;
+}
+
+.part1 {
+  margin: 30px;
+  gap: 20px;
+}
+
+.suggestionsCard {
+  display: flex;
+  border: 1px solid;
+  width: 677px;
+  height: 430px;
+  border-radius: 20px;
+}
+
+.cardImgs {
+  width: 290px;
+  height: 310px;
+  overflow: hidden;
+  margin-top: 50px;
+  transition: transform 0.5s ease;
+}
+
+.cardImgs:hover {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  transform: scale(1.1);
 }

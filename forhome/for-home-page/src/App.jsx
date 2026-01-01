@@ -340,6 +340,29 @@ function App() {
           </b>
         </p>
       </div>
+      <div className="suggestionsCards">
+        <div className="suggestionsCard">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>
+                Unity ամանորյա <br /> առաջարկ
+              </b>
+            </h1>
+            <p className="suggestionsText">
+              Ամանորյա տոներին ընդառաջ, 08․12․2025 - 31․ <br />
+              01․2026 ժամանակահատվածում Unity <br />
+              սակագնային պլանին 12 ամսով <br />
+              բաժանորդագրվողները կարող են զեղչված <br />
+              արժեքով ձեռք բերելսմարթֆոն և <br />
+              հեռուստացույց։
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+          <div className="part2">
+            <img className="cardImgs" src="public/discounts.png" alt="" />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
