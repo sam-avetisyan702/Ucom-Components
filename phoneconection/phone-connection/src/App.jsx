@@ -303,7 +303,7 @@ function App() {
               </p>
             </div>
             <div className="cardBottomPart">
-              <div className="price">
+              <div className="price2">
                 <h1 className="priceText">
                   <b>5 000 ֏</b>
                 </h1>
@@ -317,6 +317,29 @@ function App() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+      <div className="suggestionsCards">
+        <div className="suggestionsCard">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>
+                Unity ամանորյա <br /> առաջարկ
+              </b>
+            </h1>
+            <p className="suggestionsText">
+              Ամանորյա տոներին ընդառաջ, 08․12․2025 - 31․ <br />
+              01․2026 ժամանակահատվածում Unity <br />
+              սակագնային պլանին 12 ամսով <br />
+              բաժանորդագրվողները կարող են զեղչված <br />
+              արժեքով ձեռք բերելսմարթֆոն և <br />
+              հեռուստացույց։
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+          <div className="part2">
+            <img className="cardImgs" src="public/girlPhoneInHand.png" alt="" />
           </div>
         </div>
       </div>
