@@ -141,6 +141,61 @@ function App() {
             </div>
           </div>
         </div>
+
+
+        <div className="levelUpCard">
+          <div className="lvlTitleDiv">
+            <h1 className="lvlTitle">Level Up+ 3000</h1>
+          </div>
+          <div className="iconsAndTextes">
+            <div className="info">
+              <i class="fa-solid fa-globe icon"></i>
+              <p className="infoText">
+                <b>
+                  30 ԳԲ <span className="grayTextes">ինտերնետ</span>
+                </b>
+              </p>
+            </div>
+            <div className="info">
+              <i class="fa-solid fa-phone icon"></i>
+              <p className="infoText">
+                <b>
+                  1500 <span className="grayTextes">րոպե</span>
+                </b>
+              </p>
+            </div>
+            <div className="info">
+              <i class="fa-regular fa-comment icon"></i>
+              <p className="infoText">
+                <b>
+                  300 <span className="grayTextes">SMS</span>
+                </b>
+              </p>
+            </div>
+            <div className="info">
+              <img className="uplayImg" src="public/uplay.png" alt="" />
+              <p className="infoText">
+                <b>
+                  300 <span className="grayTextes">հեռուստաալիք՝</span> <br />{" "}
+                  <span className="greenTextes">Uplay հարթակում</span>
+                </b>
+              </p>
+            </div>
+            <div className="cardBottomPart">
+              <div className="price">
+                <h1 className="priceText">
+                  <b>3 000 ֏</b>
+                </h1>
+                <p className="moreDetail">
+                  <b>Ավելին</b>
+                </p>
+              </div>
+              <div className="button">
+                <div className="joinButton"><b>Միանալ</b></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
