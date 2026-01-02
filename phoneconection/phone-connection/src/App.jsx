@@ -373,6 +373,24 @@ function App() {
             <button className="moreDetailsBtn4">Մանրամասն</button>
           </div>
         </div>
+        <div className="suggestionsCard5">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>
+                Ինտերնետ փաթեթներ <br />
+                բոլորի համար
+              </b>
+            </h1>
+            <p className="suggestionsText">
+              Ընտրեք ձեր նախընտրած ինտերնետ փաթեթը <br />
+              և մնացեք կապի մեջ։ Հատուկ առաջարկի <br />
+              շրջանակներում Ucom հավելվածով փաթեթն <br />
+              ակտիվացնելու դեպքում կստանաք կրկնակի <br />
+              ծավալով ինտերնետ նույն վճարի դիմաց։
+            </p>
+            <button className="moreDetailsBtn5">Մանրամասն</button>
+          </div>
+        </div>
       </div>
     </>
   );
