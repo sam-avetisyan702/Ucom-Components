@@ -78,6 +78,15 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="forPhones">
+        <h1 className="forPhoneTitle">Սմարթֆոնների համար</h1>
+        <p className="forPhoneText">Փաթեթներ (ինտերնետ, զանգեր և SMS)</p>
+      </div>
+      <div className="payTypes">
+        <button className="prePaid">Կանխավճարային</button>
+        <button className="postPaid">հետվճարային</button>
+        <button className="postPaid">Մարզային հատուկ առաջարկ</button>
+      </div>
     </>
   );
 }
