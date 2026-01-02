@@ -298,3 +298,98 @@
   margin: 20px;
   margin-top: 30px;
 }
+
+.lvlTitle{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  width: 300px;
+  background-color: #7ce00b;
+  border-radius: 20px 20px 0px 0px;
+  padding: 20px;
+  color: white;
+}
+
+.icon{
+  color: #7ce00b;
+  font-size: 20px;
+}
+
+.infoText{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.grayTextes{
+  color: gray;
+}
+
+.info{
+  display: flex;
+  gap: 10px;
+  margin: 15px;
+}
+
+.uplayImg{
+  width: 25px;
+  height: 25px;
+  margin: 0px;
+}
+
+.greenTextes{
+  color: #7ce00b;
+  cursor: pointer;
+}
+
+.priceText{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 35px;
+}
+
+.moreDetail{
+  color: gray;
+  margin-top: 10px;
+}
+
+.price{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  padding: 10px;
+}
+
+.levelUpCard{
+  width: 340px;
+  height: 100%;
+  transition: .3s;
+  padding: 0px;
+  border-radius: 20px;
+}
+
+.levelUpCard:hover{
+  transition: .3s;
+  box-shadow: 0px 0px 10px 0px;
+}
+
+.joinButton{
+  width: 260px;
+  height: 36px;
+  border-radius: 10px;
+  text-align: center;
+  color: black;
+  padding-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #7ce00b;
+  cursor: pointer;
+  transition: .3s;
+  margin: 20px; 
+}
+
+.joinButton:hover{
+  transition: .3s;
+  background-color: #84f305;
+}
+
+.button{
+  display: flex;
+  justify-content: center;
+}
