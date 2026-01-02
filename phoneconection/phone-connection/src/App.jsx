@@ -346,6 +346,18 @@ function App() {
             <button className="moreDetailsBtn">Մանրամասն</button>
           </div>
         </div>
+        <div className="suggestionsCard3">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>uWelcome</b>
+            </h1>
+            <p className="suggestionsText">
+              Հատուկ առաջարկ զբոսաշրջիկների համար՝ <br /> անսահմանափակ ինտերնետ
+              2500 ֏/15 օր։
+            </p>
+            <button className="moreDetailsBtn">Մանրամասն</button>
+          </div>
+        </div>
       </div>
     </>
   );
