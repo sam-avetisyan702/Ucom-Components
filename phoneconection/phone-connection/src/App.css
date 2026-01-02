@@ -561,3 +561,48 @@
   background-repeat: no-repeat;
   background-position: 100%;
 }
+
+.goldenNmTitle{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 10px;
+}
+
+.goldenNmText{
+  color: gray;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 10px;
+}
+
+.selectBtn {
+  border-radius: 10px;
+  text-align: center;
+  color: black;
+  padding: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  background-color: #7ce00b;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+  margin: 10px;
+}
+
+.selectBtn:hover {
+  transition: 0.3s;
+  background-color: #84f305;
+}
+
+.goldImg{
+  width: 643px;
+  height: 376px;
+  border-radius: 20px;
+}
+
+.goldenNumbers{
+  display: flex;
+  justify-content: space-evenly;
+  margin: 40px;
+}
+
+.numberPart2{
+  margin: 100px;
+}

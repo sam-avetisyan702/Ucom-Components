@@ -392,6 +392,16 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="goldenNumbers">
+        <div className="numberPart1">
+          <img className="goldImg" src="public/goldNumbers.webp" alt="" />
+        </div>
+        <div className="numberPart2">
+          <h1 className="goldenNmTitle"><b>Ucom «գեղեցիկ» <br /> հեռախոսահամարներ</b></h1>
+          <p className="goldenNmText">Միացե՛ք Ucom-ին՝ ընտրելով «գեղեցիկ» հեռախոսահամար։</p>
+          <button className="selectBtn"><b>Ընտրել</b></button>
+        </div>
+      </div>
     </>
   );
 }
