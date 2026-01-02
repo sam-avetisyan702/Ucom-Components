@@ -331,7 +331,7 @@ function App() {
               առաջարկին և ստացեք մինչև 3 անգամ ավելի <br />
               շատ ինտերնետ 2 տարի ժամկետով։
             </p>
-            <button className="moreDetailsBtn">Մանրամասն</button>
+            <button className="moreDetailsBtn1">Մանրամասն</button>
           </div>
         </div>
 
@@ -343,7 +343,7 @@ function App() {
             <p className="suggestionsText">
               Էքստրա 3 ԳԲ փաթեթ Level Up-ի և Unity-ի <br /> համար։
             </p>
-            <button className="moreDetailsBtn">Մանրամասն</button>
+            <button className="moreDetailsBtn2">Մանրամասն</button>
           </div>
         </div>
         <div className="suggestionsCard3">
@@ -355,7 +355,22 @@ function App() {
               Հատուկ առաջարկ զբոսաշրջիկների համար՝ <br /> անսահմանափակ ինտերնետ
               2500 ֏/15 օր։
             </p>
-            <button className="moreDetailsBtn">Մանրամասն</button>
+            <button className="moreDetailsBtn3">Մանրամասն</button>
+          </div>
+        </div>
+        <div className="suggestionsCard4">
+          <div className="part1">
+            <h1 className="suggestionsTitle">
+              <b>uՊարզ</b>
+            </h1>
+            <p className="suggestionsText">
+              Լավագույն սակագնային պլանը բոլոր ցանցերի <br />
+              բաժանորդներին նույն սակագնով զանգելու <br />
+              համար։ Խոսեք տեղական բոլոր ցանցերում ում <br />
+              հետ և երբ ուզում եք միևնույն` 25 դրամ/րոպե <br />
+              սակագնով։
+            </p>
+            <button className="moreDetailsBtn4">Մանրամասն</button>
           </div>
         </div>
       </div>
