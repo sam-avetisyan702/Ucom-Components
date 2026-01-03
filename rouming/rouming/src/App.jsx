@@ -97,10 +97,16 @@ function App() {
                   placeholder="Նշեք Երկիրը"
                   id="countryInput"
                 />
-                <button className="searchBtn"><i class="fa-solid fa-magnifying-glass search"></i> <span className="searchSpan"> Որոնել</span></button>
+                <button className="searchBtn">
+                  <i class="fa-solid fa-magnifying-glass search"></i>{" "}
+                  <span className="searchSpan"> Որոնել</span>
+                </button>
               </div>
             </div>
           </div>
+        </div>
+        <div className="countrysDiv">
+          <p className="directionsText">Հիմնական ուղղություններ</p>
         </div>
       </div>
     </>

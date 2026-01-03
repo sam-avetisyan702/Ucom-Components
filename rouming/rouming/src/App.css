@@ -353,3 +353,7 @@
   position: relative;
   bottom: 6px;
 }
+
+.directionsText{
+  color: gray;
+}
