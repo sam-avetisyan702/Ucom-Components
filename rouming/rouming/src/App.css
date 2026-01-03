@@ -262,7 +262,6 @@
 .roamingDiv {
   background-color: #f7f8f7;
   width: 1475px;
-  height: 371px;
   background-image: url("../public/roumingBg.png");
   background-repeat: no-repeat;
   background-position: 100%;
@@ -307,7 +306,7 @@
   color: gray;
 }
 
-.countryText {
+.countryTextes {
   margin-left: 10px;
   font-size: 18px;
 }
@@ -335,12 +334,12 @@
   background-color: #7ce00b;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-size: 17px;
-  transition: .3s;
+  transition: 0.3s;
 }
 
-.searchBtn:hover{
+.searchBtn:hover {
   background-color: #84f305;
-  transition: .3s;
+  transition: 0.3s;
 }
 
 .search {
@@ -354,6 +353,19 @@
   bottom: 6px;
 }
 
-.directionsText{
+.directionsText {
+  color: gray;
+}
+
+.countryCard {
+  display: flex;
+  gap: 10px;
+  background-color: white;
+  padding: 10px;
+  width: 104px;
+  border-radius: 20px;
+}
+
+.countryText{
   color: gray;
 }

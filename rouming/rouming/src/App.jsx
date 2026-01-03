@@ -89,7 +89,7 @@ function App() {
           </div>
           <div className="roamingCardPart2">
             <div className="country">
-              <p className="countryText">Երկիր</p>
+              <p className="countryTextes">Երկիր</p>
               <div className="inputBtn">
                 <input
                   type="text"
@@ -107,6 +107,14 @@ function App() {
         </div>
         <div className="countrysDiv">
           <p className="directionsText">Հիմնական ուղղություններ</p>
+          <div className="countryCards">
+            <div className="countryCard">
+              <img src="public/cypros.svg" alt="" />
+              <p className="countryText">
+                <b>Կիպրոս</b>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </>
