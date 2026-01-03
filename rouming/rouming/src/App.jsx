@@ -159,7 +159,7 @@ function App() {
                 անվճար է:
               </b>
             </p>
-            <button className="moreDetailBtn">
+            <button className="moreDetailBtn1">
               <b>Ավելին</b>
             </button>
           </div>
@@ -176,54 +176,54 @@ function App() {
                 ժամանակ:
               </b>
             </p>
-            <button className="moreDetailBtn">
+            <button className="moreDetailBtn2">
               <b>Ավելին</b>
             </button>
           </div>
-        </div>
-        <div className="roamingCard">
-          <h2 className="roamingCardTitle">
-            Այցելուների <br /> համար
-          </h2>
-          <p className="roamingCardText">
-            <b>
-              Նո՞ր եք ժամանել Հայաստան: <br />
-              Ձեր բջջային հեռախոսը <br />
-              միացնելուն պես Դուք <br />
-              անմիջապես կմիանաք Ucom <br />
-              ցանցին։
-            </b>
-          </p>
-          <button className="moreDetailBtn">
-            <b>Ավելին</b>
-          </button>
-        </div>
-        <div className="roamingCard">
-          <h2 className="roamingCardTitle">
-            Ռոումինգ <br />
-            ծառայություններ <br />
-            օդում
-          </h2>
-          <p className="roamingCardText">
-            <b>
-              Շարունակե՜ք մնալ կապի մեջ
-              <br />
-              նույնիսկ թռիչքի ընթացքում։
-              <br />
-              Օգտագործեք AeroMobile
-              <br />
-              ռոումինգ ծառայություններն
-              <br />
-              ինքնաթիռում՝ պահպանելով
-              <br />
-              կապը ցանկացած
-              <br />
-              բարձրության վրա։
-            </b>
-          </p>
-          <button className="moreDetailBtn">
-            <b>Ավելին</b>
-          </button>
+          <div className="roamingCard">
+            <h2 className="roamingCardTitle">
+              Այցելուների <br /> համար
+            </h2>
+            <p className="roamingCardText">
+              <b>
+                Նո՞ր եք ժամանել Հայաստան: <br />
+                Ձեր բջջային հեռախոսը <br />
+                միացնելուն պես Դուք <br />
+                անմիջապես կմիանաք Ucom <br />
+                ցանցին։
+              </b>
+            </p>
+            <button className="moreDetailBtn3">
+              <b>Ավելին</b>
+            </button>
+          </div>
+          <div className="roamingCard">
+            <h2 className="roamingCardTitle">
+              Ռոումինգ <br />
+              ծառայություններ <br />
+              օդում
+            </h2>
+            <p className="roamingCardText">
+              <b>
+                Շարունակե՜ք մնալ կապի մեջ
+                <br />
+                նույնիսկ թռիչքի ընթացքում։
+                <br />
+                Օգտագործեք AeroMobile
+                <br />
+                ռոումինգ ծառայություններն
+                <br />
+                ինքնաթիռում՝ պահպանելով
+                <br />
+                կապը ցանկացած
+                <br />
+                բարձրության վրա։
+              </b>
+            </p>
+            <button className="moreDetailBtn4">
+              <b>Ավելին</b>
+            </button>
+          </div>
         </div>
       </div>
     </>
