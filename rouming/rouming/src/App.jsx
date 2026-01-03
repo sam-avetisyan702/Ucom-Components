@@ -181,6 +181,23 @@ function App() {
             </button>
           </div>
         </div>
+        <div className="roamingCard">
+          <h2 className="roamingCardTitle">
+            Այցելուների <br /> համար
+          </h2>
+          <p className="roamingCardText">
+            <b>
+              Նո՞ր եք ժամանել Հայաստան: <br />
+              Ձեր բջջային հեռախոսը <br />
+              միացնելուն պես Դուք <br />
+              անմիջապես կմիանաք Ucom <br />
+              ցանցին։
+            </b>
+          </p>
+          <button className="moreDetailBtn">
+            <b>Ավելին</b>
+          </button>
+        </div>
       </div>
     </>
   );
