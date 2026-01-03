@@ -141,6 +141,30 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="ucomRoamingandTypes">
+        <h1 className="roamingTitle2">
+          <b>Ucom ռոումինգ</b>
+        </h1>
+        <div className="roamingCards">
+          <div className="roamingCard">
+            <h2 className="roamingCardTitle">Ակտիվացում *121#</h2>
+            <p className="roamingCardText">
+              <b>
+                Արտերկրում Ձեր Ucom <br />
+                հեռախոսահամարից օգտվելու <br />
+                համար մինչև Հայաստանից <br />
+                մեկնելն ակտիվացրեք <br />
+                ռոումինգ ծառայությունը: <br />
+                Ռոումինգի ակտիվացումն <br />
+                անվճար է:
+              </b>
+            </p>
+            <button className="moreDetailBtn">
+              <b>Ավելին</b>
+            </button>
+          </div>
+        </div>
+      </div>
     </>
   );
 }
