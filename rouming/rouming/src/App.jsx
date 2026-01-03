@@ -114,6 +114,12 @@ function App() {
                 <b>Կիպրոս</b>
               </p>
             </div>
+            <div className="countryCard">
+              <img src="public/egypt.svg" alt="" />
+              <p className="countryText">
+                <b>Եգիպտոս</b>
+              </p>
+            </div>
           </div>
         </div>
       </div>
