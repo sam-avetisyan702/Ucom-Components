@@ -258,3 +258,98 @@
   padding-left: 10px;
   padding-right: 10px;
 }
+
+.roamingDiv {
+  background-color: #f7f8f7;
+  width: 1475px;
+  height: 371px;
+  background-image: url("../public/roumingBg.png");
+  background-repeat: no-repeat;
+  background-position: 100%;
+  margin-top: 100px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.roamingTitle {
+  padding-top: 50px;
+  text-align: center;
+}
+
+.whitePart {
+  width: 670px;
+  height: 174px;
+  background-color: white;
+  border-radius: 20px;
+  margin: 30px;
+  padding: 10px;
+}
+
+.roamingCardPart1 {
+  display: flex;
+}
+
+.type {
+  border-bottom: 1px solid #7ce00b;
+  font-size: 18px;
+}
+
+.roamingTypes1 {
+  margin: 10px;
+}
+
+.roamingTypes2 {
+  margin-top: 10px;
+  color: gray;
+}
+
+.countryText {
+  margin-left: 10px;
+  font-size: 18px;
+}
+
+.country {
+  display: flex;
+  flex-direction: column;
+}
+
+#countryInput {
+  width: 490px;
+  height: 46px;
+  border: 1px solid gainsboro;
+  border-radius: 10px;
+  font-size: 18px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.searchBtn {
+  width: 120px;
+  height: 56px;
+  border-radius: 10px;
+  border: none;
+  background-color: #7ce00b;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 17px;
+  transition: .3s;
+}
+
+.searchBtn:hover{
+  background-color: #84f305;
+  transition: .3s;
+}
+
+.search {
+  color: black;
+  position: relative;
+  bottom: 4px;
+}
+
+.searchSpan {
+  position: relative;
+  bottom: 6px;
+}

@@ -1,9 +1,9 @@
-import './App.css'
+import "./App.css";
 
 function App() {
   return (
     <>
-    <div className="topHeader">
+      <div className="topHeader">
         <div className="top-part1">
           <div className="part1-textes">
             <p className="textes span1">Անհատներ</p>
@@ -78,8 +78,33 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="roamingDiv">
+        <h1 className="roamingTitle">Ռոումինգ</h1>
+        <div className="whitePart">
+          <div className="roamingCardPart1">
+            <p className="roamingTypes1">
+              <span className="type">Ռոումինգ</span>
+            </p>
+            <p className="roamingTypes2">Միջազգային զանգեր</p>
+          </div>
+          <div className="roamingCardPart2">
+            <div className="country">
+              <p className="countryText">Երկիր</p>
+              <div className="inputBtn">
+                <input
+                  type="text"
+                  name=""
+                  placeholder="Նշեք Երկիրը"
+                  id="countryInput"
+                />
+                <button className="searchBtn"><i class="fa-solid fa-magnifying-glass search"></i> <span className="searchSpan"> Որոնել</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
