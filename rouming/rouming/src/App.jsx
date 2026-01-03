@@ -225,6 +225,65 @@ function App() {
             </button>
           </div>
         </div>
+        <div className="suggestionsCards">
+          <div className="suggestionsCard1">
+            <div className="part1">
+              <h1 className="suggestionsTitle">
+                <b>
+                  uTravel ինտերնետ
+                  <br /> փաթեթ
+                </b>
+              </h1>
+              <p className="suggestionsText">
+                Ճանապարհն ուր էլ որ տանի, Ucom-ի հետ միշտ
+                <br />
+                կապի մեջ եք։ Վրաստան, ԱՄԷ, Եգիպտոս,
+                <br />
+                Իտալիա, Իսպանիա, Ավստրիա և մի շարք
+                <br />
+                հայտնի ուղղություններ մեկնելիս ակտիվացրեք <br />
+                uTravel մատչելի ռոումինգ ինտերնետ <br />
+                փաթեթներից մեկը։
+              </p>
+              <button className="moreDetailsBtn1">Մանրամասն</button>
+            </div>
+          </div>
+
+          <div className="suggestionsCard2">
+            <div className="part1">
+              <h1 className="suggestionsTitle">
+                <b>
+                  Ինտերնետ
+                  <br /> ռոումինգում
+                  <br /> փաթեթներ
+                </b>
+              </h1>
+              <p className="suggestionsText">
+                Եթե ցանկանում եք անընդմեջ կիսվել Ձեր
+                <br />
+                հանգստի գեղեցիկ դրվագներով, ակտիվացրե՛ք
+                <br />
+                Ինտերնետ ռոումինգում փաթեթներից որևէ
+                <br />
+                մեկը։
+              </p>
+              <button className="moreDetailsBtn2">Մանրամասն</button>
+            </div>
+          </div>
+          <div className="suggestionsCard3">
+            <div className="part1">
+              <h1 className="suggestionsTitle">
+                <b>Չաթ ռոումինգում</b>
+              </h1>
+              <p className="suggestionsText">
+                Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ,<br /> 
+                Կիպրոս, Իտալիա, Իսպանիա կամ նշված այլ <br />
+                ծովափնյա երկիր մեկնելիս մնացե՛ք կապի մեջ։
+              </p>
+              <button className="moreDetailsBtn3">Մանրամասն</button>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
