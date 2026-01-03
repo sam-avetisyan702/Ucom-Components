@@ -163,6 +163,23 @@ function App() {
               <b>Ավելին</b>
             </button>
           </div>
+          <div className="roamingCard">
+            <h2 className="roamingCardTitle">
+              Խորհուրդներ <br /> ռոումինգի համար
+            </h2>
+            <p className="roamingCardText">
+              <b>
+                Ucom ռոումինգի հետ միշտ <br />
+                կապի մեջ եղեք Ձեր ընտանիքի <br />
+                անդամների և ընկերների հետ <br />
+                գործուղման և հանգստի <br />
+                ժամանակ:
+              </b>
+            </p>
+            <button className="moreDetailBtn">
+              <b>Ավելին</b>
+            </button>
+          </div>
         </div>
       </div>
     </>
