@@ -276,7 +276,8 @@ function App() {
                 <b>Չաթ ռոումինգում</b>
               </h1>
               <p className="suggestionsText">
-                Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ,<br /> 
+                Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ,
+                <br />
                 Կիպրոս, Իտալիա, Իսպանիա կամ նշված այլ <br />
                 ծովափնյա երկիր մեկնելիս մնացե՛ք կապի մեջ։
               </p>
@@ -284,6 +285,13 @@ function App() {
             </div>
           </div>
         </div>
+      </div>
+      <div className="dateTextesDiv">
+        <p className="dateText">
+          <b>*06․10․2025թ․-ից ՌԴ-ի տարածքում ռոումինգ ծառայությունների մատուցման
+          <span className="greenText">պայմանների</span> փոփոխություն։ <br />
+          **01․04․2026թ․-ից Etisalat ԱՄԷ ցանցում գործելու են հետևյալ <span className="greenText">սակագները։</span></b>
+        </p>
       </div>
     </>
   );

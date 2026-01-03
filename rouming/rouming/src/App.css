@@ -547,3 +547,16 @@
   margin: 20px;
   font-size: 20px;
 }
+
+.greenText{
+  color: #7ce00b;
+}
+
+.dateText{
+  border-left:7px solid #7ce00b;
+}
+
+.dateTextesDiv{
+  margin: 50px;
+  margin-top: 100px;
+}
