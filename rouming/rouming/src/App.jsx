@@ -126,6 +126,12 @@ function App() {
                 <b>Վրաստան</b>
               </p>
             </div>
+            <div className="countryCard">
+              <img src="public/italy.svg" alt="" />
+              <p className="countryText">
+                <b>Իտալիա</b>
+              </p>
+            </div>
           </div>
         </div>
       </div>
