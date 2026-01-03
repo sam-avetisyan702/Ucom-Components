@@ -120,6 +120,12 @@ function App() {
                 <b>Եգիպտոս</b>
               </p>
             </div>
+            <div className="countryCard">
+              <img src="public/georgie.svg" alt="" />
+              <p className="countryText">
+                <b>Վրաստան</b>
+              </p>
+            </div>
           </div>
         </div>
       </div>
