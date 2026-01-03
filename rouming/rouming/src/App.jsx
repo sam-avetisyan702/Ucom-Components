@@ -105,8 +105,8 @@ function App() {
             </div>
           </div>
         </div>
+        <p className="directionsText">Հիմնական ուղղություններ</p>
         <div className="countrysDiv">
-          <p className="directionsText">Հիմնական ուղղություններ</p>
           <div className="countryCards">
             <div className="countryCard">
               <img src="public/cypros.svg" alt="" />
@@ -130,6 +130,12 @@ function App() {
               <img src="public/italy.svg" alt="" />
               <p className="countryText">
                 <b>Իտալիա</b>
+              </p>
+            </div>
+            <div className="countryCard">
+              <img src="public/arab.svg" alt="" />
+              <p className="countryText">
+                <b>ԱՄԷ</b>
               </p>
             </div>
           </div>
