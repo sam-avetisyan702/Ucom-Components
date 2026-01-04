@@ -501,3 +501,14 @@
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   border-radius: 15px;
 }
+
+.specialPaidBtn {
+  border: 5px solid gray;
+  background: none;
+  color: white;
+  width: 376px;
+  height: 78px;
+  font-size: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border-radius: 15px;
+}
