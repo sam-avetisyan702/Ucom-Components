@@ -103,6 +103,19 @@ function App() {
                 <b>Մինչև 3x ավելի արագ, քան 4G-ն</b>
               </p>
             </div>
+            <div className="card5G">
+              <img className="cardImg" src="public/star2.png" alt="" />
+              <h2 className="title5G">
+                <b>ԱՎԵԼԻ ՀԶՈՐ</b>
+              </h2>
+              <p className="text5G">
+                <b>
+                  Հուսալի կապ, նույնիսկ երբ բոլորը
+                  <br />
+                  միաժամանակ առցանց են
+                </b>
+              </p>
+            </div>
           </div>
         </div>
       </div>
