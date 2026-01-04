@@ -524,6 +524,8 @@
   background-size: 100%;
   background-repeat: no-repeat;
   width: 322px;
+  display: flex;
+  justify-content: space-between;
 }
 
 .levelUpImg {
@@ -626,4 +628,12 @@
 .cardPart2 {
   display: flex;
   justify-content: space-between;
+}
+
+.smallStar{
+  width: 60px;
+  height: 60px;
+  position: relative;
+  top: 20px;
+  right: 30px;
 }
