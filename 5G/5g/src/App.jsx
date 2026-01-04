@@ -78,6 +78,15 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="contentImg">
+        <div className="part1">
+          <img id="logo5G" src="public/logo_5g.svg" alt="" />
+          <p className="tryText">ՓՈՐՁԻՐ ԱՊԱԳԱՆ</p>
+        </div>
+        <div className="part2">
+          <img id="greenObject" src="public/greenObject.svg" alt="" />
+        </div>
+      </div>
     </>
   );
 }

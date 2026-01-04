@@ -1,31 +1,3 @@
-/* .logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-} */
-
 * {
   margin: 0px;
   padding: 0px;
@@ -307,4 +279,56 @@
   justify-content: space-between;
   padding-left: 10px;
   padding-right: 10px;
+}
+
+.contentImg {
+  background-image: url("../public/greenandblackBG.webp");
+  width: 100%;
+  margin-top: 20px;
+}
+
+.tryText {
+  color: white;
+  font-size: 75px;
+}
+
+.part1 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px;
+}
+
+#logo5G {
+  width: 370px;
+  height: 160px;
+}
+
+#greenObject {
+  width: 600px;
+  height: auto;
+  user-select: none;
+  pointer-events: none;
+  animation: spin 20s linear infinite;
+  will-change: transform;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.part2 {
+  position: relative;
+  width: 100%;
+  overflow: hidden; /* Սա ամենակարևորն է. կտրում է դուրս եկած մասերը */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
 }
