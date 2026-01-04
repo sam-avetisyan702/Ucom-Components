@@ -175,7 +175,8 @@
   cursor: pointer;
   padding: 5px;
   transition: 0.3s;
-  width: 85px;
+  width: 115px;
+  height: 25px;
   border-radius: 5px;
 }
 
@@ -189,7 +190,8 @@
   cursor: pointer;
   padding: 5px;
   transition: 0.3s;
-  width: 70px;
+  width: 85px;
+  height: 25px;
   border-radius: 5px;
 }
 
@@ -385,6 +387,9 @@
 }
 
 .cards5G{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   background: radial-gradient(38.29% 92.09% at 50% 50%, #003d31, #003a2f 28%, #003228 43%, #00241d 56%, #00110d 67%, #000 74%);
   width: 100%;
   height: 688px;
@@ -420,4 +425,16 @@
   font-size: 20px;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   text-align: center;
+}
+
+.speedDatchik{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-self: center;
+}
+
+#speed{
+  width: 950px;
+  height: 500px;
 }

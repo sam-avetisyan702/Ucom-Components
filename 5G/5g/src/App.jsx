@@ -131,6 +131,9 @@ function App() {
             </div>
           </div>
         </div>
+        <div className="speedDatchik">
+          <img id="speed" src="public/speedDatchik.png" alt="" />
+        </div>
       </div>
     </>
   );
