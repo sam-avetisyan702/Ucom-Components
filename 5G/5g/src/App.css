@@ -668,8 +668,8 @@
 }
 
 .phoneImg {
-  width: 100px;
-  height: 200px;
+  width: 150px;
+  height: 300px;
   box-shadow: 0px 0px 100px 0px white;
   border-radius: 20px;
 }
@@ -703,4 +703,11 @@
   align-items: center;
   width: 250px;
   gap: 20px;
+}
+
+.phoneCards{
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  margin-top: 150px;
 }
