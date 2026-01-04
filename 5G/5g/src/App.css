@@ -692,11 +692,11 @@
 
 .phonePrice {
   color: white;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-size: 20px;
 }
 
-.phoneCard{
+.phoneCard {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -705,9 +705,61 @@
   gap: 20px;
 }
 
-.phoneCards{
+.phoneCards {
   display: flex;
   justify-content: space-between;
   padding: 30px;
   margin-top: 150px;
+}
+
+.ad5G {
+  background-image: url("../public/transfer_bg.webp");
+  background-size: cover;
+  background-position: 100%;
+  width: 100%;
+  height: 670px;
+}
+
+.whiteTitle {
+  color: white;
+  font-size: 41px;
+}
+
+.whiteTitle2 {
+  color: white;
+  font-size: 60px;
+}
+
+.joinBtn2 {
+  background-image: url(../public/btn_bg.png);
+  width: 350px;
+  height: 75px;
+  border: none;
+  border-radius: 15px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+  font-size: 30px;
+  margin: 50px;
+}
+
+.bigTitlePart2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  margin-right: 100px;
+  width: 750px;
+}
+
+.ad5G {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bigTitlePart1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 100px;
 }

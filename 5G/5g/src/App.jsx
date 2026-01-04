@@ -523,6 +523,18 @@ function App() {
             </button>
           </div>
         </div>
+        <div className="ad5G">
+          <div className="bigTitlePart1">
+            <img src="public/logo_5g.svg" alt="" />
+          </div>
+          <div className="bigTitlePart2">
+            <h1 className="whiteTitle">Փորձիր 5-րդ սերնդի օպերատորին</h1>
+            <h1 className="whiteTitle2">Արի Ucom` քո համարով</h1>
+            <button className="joinBtn2">
+              <b>Միանալ</b>
+            </button>
+          </div>
+        </div>
       </div>
     </>
   );
