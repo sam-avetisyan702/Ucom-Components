@@ -500,6 +500,17 @@ function App() {
               <b>Գնել</b>
             </button>
           </div>
+
+          <div className="phoneCard">
+            <img className="phoneImg" src="public/S24.png" alt="" />
+            <h2 className="phoneName">Samsung Galaxy S24 5G</h2>
+            <p className="phonePrice">
+              <b>296,900 ֏</b>
+            </p>
+            <button className="payBtn">
+              <b>Գնել</b>
+            </button>
+          </div>
         </div>
       </div>
     </>
