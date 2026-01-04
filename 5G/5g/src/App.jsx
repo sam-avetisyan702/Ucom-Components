@@ -116,6 +116,19 @@ function App() {
                 </b>
               </p>
             </div>
+            <div className="card5G">
+              <img className="cardImg" src="public/layer.png" alt="" />
+              <h2 className="title5G">
+                <b>ՆՈՐԱՐԱՐ</b>
+              </h2>
+              <p className="text5G">
+                <b>
+                  Նորարար լուծումներ,
+                  <br /> հեղափոխական
+                  <br /> հնարավորություններ
+                </b>
+              </p>
+            </div>
           </div>
         </div>
       </div>
