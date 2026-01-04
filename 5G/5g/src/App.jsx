@@ -511,6 +511,17 @@ function App() {
               <b>Գնել</b>
             </button>
           </div>
+
+          <div className="phoneCard">
+            <img className="phoneImg" src="public/Motorola.png" alt="" />
+            <h2 className="phoneName">Motorola Moto G35</h2>
+            <p className="phonePrice">
+              <b>55, 000 ֏</b>
+            </p>
+            <button className="payBtn">
+              <b>Գնել</b>
+            </button>
+          </div>
         </div>
       </div>
     </>
