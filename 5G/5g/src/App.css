@@ -666,3 +666,40 @@
   color: white;
   font-size: 20px;
 }
+
+.phoneImg {
+  width: 100px;
+  height: 200px;
+  box-shadow: 0px 0px 100px 0px white;
+  border-radius: 20px;
+}
+
+.payBtn {
+  background-image: url(../public/btn_bg.png);
+  width: 200px;
+  height: 46px;
+  border: none;
+  border-radius: 10px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+}
+
+.phoneName {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.phonePrice {
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 20px;
+}
+
+.phoneCard{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  gap: 20px;
+}
