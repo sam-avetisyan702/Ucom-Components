@@ -140,13 +140,22 @@ function App() {
           </p>
           <p className="infoText">ՀԱՍԱՆԵԼԻ ԲՆԱԿՉՈՒԹՅԱՆ 94%-ԻՆ</p>
         </div>
-        <iframe
-          id="map"
-          src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d168905.1092192414!2d44.52873320117184!3d40.18877748110166!3m2!1i1024!2i768!4f13.1!5e1!3m2!1shy!2sus!4v1767539127861!5m2!1shy!2sus"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
+        <div className="mapDiv">
+          <iframe
+            id="map"
+            src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d168905.1092192414!2d44.52873320117184!3d40.18877748110166!3m2!1i1024!2i768!4f13.1!5e1!3m2!1shy!2sus!4v1767539127861!5m2!1shy!2sus"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+        <div className="cards5G2">
+          <div className="title">
+            <p className="try5GTitle">Փորձիր</p>
+            <img className="whiteLogo" src="public/whiteLogo5G.svg" alt="" />
+            <p className="try5GTitle">ինտերնետը*</p>
+          </div>
+        </div>
       </div>
     </>
   );

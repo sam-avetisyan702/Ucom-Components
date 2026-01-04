@@ -467,3 +467,15 @@
   border-radius: 50px;
   border: none;
 }
+
+.try5GTitle{
+  color: white;
+  font-size: 60px;
+}
+
+.title{
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 100px;
+}
