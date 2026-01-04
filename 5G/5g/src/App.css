@@ -281,10 +281,10 @@
   padding-right: 10px;
 }
 
-.contentImg {
+.content {
   background-image: url("../public/greenandblackBG.webp");
-  width: 100%;
   margin-top: 20px;
+  width: 100%;
 }
 
 .tryText {
@@ -369,4 +369,17 @@
     position: absolute;
     right: 0px;
   }
+}
+
+.avantagesText{
+  color: white;
+  font-size: 65px;
+}
+
+.advantages{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 150px;
 }
