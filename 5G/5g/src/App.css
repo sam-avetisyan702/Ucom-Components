@@ -487,6 +487,17 @@
   width: 376px;
   height: 78px;
   font-size: 20px;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border-radius: 15px;
+}
+
+.postPaidBtn {
+  background: linear-gradient(0deg, #91cecbb3, #37afafb3 55%, #006851b3);
+  color: white;
+  border: none;
+  width: 376px;
+  height: 78px;
+  font-size: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   border-radius: 15px;
 }

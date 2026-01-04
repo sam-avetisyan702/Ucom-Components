@@ -159,6 +159,7 @@ function App() {
       </div>
       <div className="buttons">
         <button className="prePaidBtn"><b>Կանխավճարային</b></button>
+        <button className="postPaidBtn"><b>Կանխավճարային</b></button>
       </div>
     </>
   );
