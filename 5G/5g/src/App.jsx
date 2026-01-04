@@ -206,7 +206,11 @@ function App() {
               </div>
               <div className="iconText">
                 <div className="iconTextPart1">
-                  <img className="iconImg" src="public/uplayGreenLogo.svg" alt="" />
+                  <img
+                    className="iconImg"
+                    src="public/uplayGreenLogo.svg"
+                    alt=""
+                  />
                 </div>
                 <div className="iconTextPart2">
                   <p className="minute">
@@ -220,16 +224,19 @@ function App() {
             </div>
             <div className="cardPart2">
               <div className="cardBottomPart1">
-                <p className="priceText"><b><span className="priceSpan">2500</span> <br /> ֏/ամիս</b></p>
+                <p className="priceText">
+                  <b>
+                    <span className="priceSpan">2500</span> <br /> ֏/ամիս
+                  </b>
+                </p>
               </div>
               <div className="cardBottomPart2">
-                <button className="joinBtn"><b>Միանալ</b></button>
+                <button className="joinBtn">
+                  <b>Միանալ</b>
+                </button>
               </div>
             </div>
           </div>
-
-
-
 
           <div className="levelUpCard">
             <div className="cardPart1">
@@ -270,7 +277,11 @@ function App() {
               </div>
               <div className="iconText">
                 <div className="iconTextPart1">
-                  <img className="iconImg" src="public/uplayGreenLogo.svg" alt="" />
+                  <img
+                    className="iconImg"
+                    src="public/uplayGreenLogo.svg"
+                    alt=""
+                  />
                 </div>
                 <div className="iconTextPart2">
                   <p className="minute">
@@ -284,18 +295,88 @@ function App() {
             </div>
             <div className="cardPart2">
               <div className="cardBottomPart1">
-                <p className="priceText"><b><span className="priceSpan">3000</span> <br /> ֏/ամիս</b></p>
+                <p className="priceText">
+                  <b>
+                    <span className="priceSpan">3000</span> <br /> ֏/ամիս
+                  </b>
+                </p>
               </div>
               <div className="cardBottomPart2">
-                <button className="joinBtn"><b>Միանալ</b></button>
+                <button className="joinBtn">
+                  <b>Միանալ</b>
+                </button>
               </div>
             </div>
           </div>
 
-
-
-
-          
+          <div className="levelUpCard">
+            <div className="cardPart1">
+              <div className="cardTitle">
+                <img
+                  className="levelUpImg"
+                  src="public/levelup-4000.svg"
+                  alt=""
+                />
+              </div>
+              <div className="iconText">
+                <div className="iconTextPart1">
+                  <img className="iconImg" src="public/phone.svg" alt="" />
+                </div>
+                <div className="iconTextPart2">
+                  <p className="minute">
+                    <b>
+                      <span className="minuteNum">500</span> րոպե
+                    </b>
+                  </p>
+                  <img className="flags" src="public/flags.svg" alt="" />
+                </div>
+              </div>
+              <div className="iconText">
+                <div className="iconTextPart1">
+                  <img className="iconImg" src="public/planet.svg" alt="" />
+                </div>
+                <div className="iconTextPart2">
+                  <p className="minute">
+                    <b>
+                      <span className="minuteNum">Անսահմանափակ</span>
+                    </b>
+                  </p>
+                  <p className="grayText">ինտերնետ</p>
+                </div>
+              </div>
+              <div className="iconText">
+                <div className="iconTextPart1">
+                  <img
+                    className="iconImg"
+                    src="public/uplayGreenLogo.svg"
+                    alt=""
+                  />
+                </div>
+                <div className="iconTextPart2">
+                  <p className="minute">
+                    <b>
+                      <span className="minuteNum">33</span> Հեռուստալիք
+                    </b>
+                  </p>
+                  <p className="grayText">Uplay Հարթակում</p>
+                </div>
+              </div>
+            </div>
+            <div className="cardPart2">
+              <div className="cardBottomPart1">
+                <p className="priceText">
+                  <b>
+                    <span className="priceSpan">4000</span> <br /> ֏/ամիս
+                  </b>
+                </p>
+              </div>
+              <div className="cardBottomPart2">
+                <button className="joinBtn">
+                  <b>Միանալ</b>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </>
