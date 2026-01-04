@@ -326,9 +326,47 @@
 .part2 {
   position: relative;
   width: 100%;
-  overflow: hidden; /* Սա ամենակարևորն է. կտրում է դուրս եկած մասերը */
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 1;
+}
+
+.left5G {
+  position: absolute;
+  left: 0px;
+  width: 619px;
+  height: 474px;
+  animation: goRight 3s;
+}
+
+@keyframes goRight {
+  from {
+    position: absolute;
+    left: -619px;
+  }
+  to {
+    position: absolute;
+    left: 0px;
+  }
+}
+
+.right5G {
+  position: absolute;
+  right: 0px;
+  width: 619px;
+  height: 474px;
+  animation: goLeft 3s;
+}
+
+@keyframes goLeft {
+  from {
+    position: absolute;
+    right: -619px;
+  }
+  to {
+    position: absolute;
+    right: 0px;
+  }
 }

@@ -85,6 +85,8 @@ function App() {
         </div>
         <div className="part2">
           <img id="greenObject" src="public/greenObject.svg" alt="" />
+          <img className="left5G" src="public/leftG.png" alt="" />
+          <img className="right5G" src="public/right5G.png" alt="" />
         </div>
       </div>
     </>
