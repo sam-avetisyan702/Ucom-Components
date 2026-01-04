@@ -92,6 +92,19 @@ function App() {
           <img src="public/logo_5g.svg" alt="" />
           <p className="avantagesText">ԱՌԱՎԵԼՈՒԹՅՈՒՆՆԵՐ</p>
         </div>
+        <div className="cardsDiv">
+          <div className="cards5G">
+            <div className="card5G">
+              <img className="cardImg" src="public/racket.png" alt="" />
+              <h2 className="title5G">
+                <b>ԱՎԵԼԻ ԱՐԱԳ</b>
+              </h2>
+              <p className="text5G">
+                <b>Մինչև 3x ավելի արագ, քան 4G-ն</b>
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );

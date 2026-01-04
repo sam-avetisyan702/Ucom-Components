@@ -383,3 +383,41 @@
   align-items: center;
   margin-top: 150px;
 }
+
+.cards5G{
+  background: radial-gradient(38.29% 92.09% at 50% 50%, #003d31, #003a2f 28%, #003228 43%, #00241d 56%, #00110d 67%, #000 74%);
+  width: 100%;
+  height: 688px;
+}
+
+.cardsDiv{
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.card5G{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 432px;
+  height: 363px;
+}
+
+.cardImg{
+  width: 225px;
+  height: 225px;
+}
+
+.title5G{
+  color: white;
+}
+
+.text5G{
+  color: white;
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+}
