@@ -464,6 +464,21 @@ function App() {
             </div>
           </div>
         </div>
+        <div className="bigTitle5G">
+          <div className="titlePart1">
+            <img src="public/whiteLogo5G.svg" alt="" />
+            <p className="bigTitleText">ՍՄԱՐԹՖՈՆՆԵՐ</p>
+          </div>
+          <div className="titlePart2">
+            <p className="smallTitleText">
+              Գնիր քո նոր 5G սմարթֆոնը մեր{" "}
+              <ins>
+                <b>օնլայն խանութից</b>
+              </ins>
+            </p>
+          </div>
+        </div>
+        </div>
       </div>
     </>
   );

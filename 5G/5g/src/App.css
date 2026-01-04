@@ -630,10 +630,39 @@
   justify-content: space-between;
 }
 
-.smallStar{
+.smallStar {
   width: 60px;
   height: 60px;
   position: relative;
   top: 20px;
   right: 30px;
+}
+
+.levelUpCards {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  margin-top: 50px;
+}
+
+.bigTitleText {
+  font-size: 50px;
+  color: white;
+}
+
+.titlePart1 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 170px;
+}
+
+.titlePart2 {
+  display: flex;
+  justify-content: center;
+}
+
+.smallTitleText {
+  color: white;
+  font-size: 20px;
 }
