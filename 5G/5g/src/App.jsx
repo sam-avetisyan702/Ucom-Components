@@ -482,7 +482,20 @@ function App() {
           <div className="phoneCard">
             <img className="phoneImg" src="public/iphone-17.png" alt="" />
             <h2 className="phoneName">Iphone 17 Pro</h2>
-            <p className="phonePrice"><b>612,900 ֏</b></p>
+            <p className="phonePrice">
+              <b>612,900 ֏</b>
+            </p>
+            <button className="payBtn">
+              <b>Գնել</b>
+            </button>
+          </div>
+
+          <div className="phoneCard">
+            <img className="phoneImg" src="public/Honor.png" alt="" />
+            <h2 className="phoneName">Honor 400 Lite 5G</h2>
+            <p className="phonePrice">
+              <b>109,900 ֏</b>
+            </p>
             <button className="payBtn">
               <b>Գնել</b>
             </button>
