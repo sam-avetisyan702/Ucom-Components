@@ -134,6 +134,12 @@ function App() {
         <div className="speedDatchik">
           <img id="speed" src="public/speedDatchik.png" alt="" />
         </div>
+        <div className="info5G">
+          <p className="infoTitle">
+            ԱՄԵՆԱԼԱՅՆ ԱՄԵՆԱԼԱՅՆ ԾԱԾԿՈՒՅԹԸ <br /> ՀԱՅԱՍՏԱՆՈՒՄ
+          </p>
+          <p className="infoText">ՀԱՍԱՆԵԼԻ ԲՆԱԿՉՈՒԹՅԱՆ 94%-ԻՆ</p>
+        </div>
       </div>
     </>
   );
