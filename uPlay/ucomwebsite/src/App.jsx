@@ -110,8 +110,24 @@ function App() {
           </p>
         </div>
         <div className="video">
-          <iframe width="1240" height="698" src="https://www.youtube.com/embed/35OLUSX4x0I" title="Ucom | UPlay_Arm_FHD" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <iframe
+            width="1240"
+            height="698"
+            src="https://www.youtube.com/embed/35OLUSX4x0I"
+            title="Ucom | UPlay_Arm_FHD"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
         </div>
+        <div className="videoButtons">
+          <p className="videoBtnText">Պատրա՞ստ եք փորձել նորը</p>
+          <button className="joinBtn"><b>Միանալ</b></button>
+        </div>
+      </div>
+      <div className="uplayInfo">
+        
       </div>
     </>
   );
