@@ -763,3 +763,27 @@
   justify-content: center;
   margin: 100px;
 }
+
+.title1{
+  color: white;
+  font-size: 40px;
+}
+
+.connectTitle{
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 30px;
+}
+
+.smallLogo5G{
+  width: 103px;
+  height: 45px;
+  margin-top: 15px;
+}
+
+.smallTitle{
+  color: white;
+  text-align: center;
+  font-size: 25px;
+}

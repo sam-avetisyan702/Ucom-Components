@@ -535,6 +535,17 @@ function App() {
             </button>
           </div>
         </div>
+        <div className="howConnect5GDiv">
+          <div className="connectTitle">
+            <h1 className="title1">ԻՆՉՊԵ՞Ս ՄԻԱՆԱԼ</h1>
+            <img className="smallLogo5G" src="public/5Glogo.svg" alt="" />
+            <h1 className="title1">ՑԱՆՑԻՆ</h1>
+          </div>
+          <h1 className="smallTitle">
+            5G ցանցին միանալու համար պարզապես թարմացրու
+            <br /> սմարթֆոնիդ կարգավորումները
+          </h1>
+        </div>
       </div>
     </>
   );
