@@ -300,49 +300,63 @@ function App() {
           Հեռուստատեսության նոր ձևաչափ, որը կփոխի ժամանցի մասին Ձեր
           պատկերացումները
         </h4>
-        <div className="uplayAbilitiesCards">
-          <div className="uplayAbilitiesCard">
-            <img className="uplayIcons" src="public/catchup_icon.svg" alt="" />
-            <h3 className="abilitiesCardTitle">
-              Հաղորդումները դիտեք
-              <br /> Ձեզ հարմար ժամանակ
-            </h3>
-            <h3 className="abilitiesCardText">Catch-up մինչև 7 օր</h3>
-          </div>
+        <div className="uplayAbiltiesCardFlex">
+          <div className="uplayAbilitiesCards">
+            <div className="uplayAbilitiesCard">
+              <img
+                className="uplayIcons"
+                src="public/catchup_icon.svg"
+                alt=""
+              />
+              <h3 className="abilitiesCardTitle">
+                Հաղորդումները դիտեք
+                <br /> Ձեզ հարմար ժամանակ
+              </h3>
+              <h3 className="abilitiesCardText">Catch-up մինչև 7 օր</h3>
+            </div>
 
-          <div className="uplayAbilitiesCard">
-            <img className="uplayIcons" src="public/profile_icon.svg" alt="" />
-            <h3 className="abilitiesCardTitle">
-              1 բաժանորդագրություն 5 <br /> սարքավորում
-            </h3>
-            <h3 className="abilitiesCardText">
-              Միևնույն օգտահաշվով մուտք գործեք
-              <br />
-              Uplay հարթակ 5 տարբեր
-              <br /> սարքավորումներով
-            </h3>
-          </div>
+            <div className="uplayAbilitiesCard">
+              <img
+                className="uplayIcons"
+                src="public/profile_icon.svg"
+                alt=""
+              />
+              <h3 className="abilitiesCardTitle">
+                1 բաժանորդագրություն 5 <br /> սարքավորում
+              </h3>
+              <h3 className="abilitiesCardText">
+                Միևնույն օգտահաշվով մուտք գործեք
+                <br />
+                Uplay հարթակ 5 տարբեր
+                <br /> սարքավորումներով
+              </h3>
+            </div>
 
-          <div className="uplayAbilitiesCard">
-            <img className="uplayIcons" src="public/content_icon.svg" alt="" />
-            <h3 className="abilitiesCardTitle">Ճկուն փաթեթներ</h3>
-            <h3 className="abilitiesCardText">
-              Ընտրեք և վճարեք միայն Ձեր
-              <br /> նախընտրած բովանդակության համար
-            </h3>
-          </div>
+            <div className="uplayAbilitiesCard">
+              <img
+                className="uplayIcons"
+                src="public/content_icon.svg"
+                alt=""
+              />
+              <h3 className="abilitiesCardTitle">Ճկուն փաթեթներ</h3>
+              <h3 className="abilitiesCardText">
+                Ընտրեք և վճարեք միայն Ձեր
+                <br /> նախընտրած բովանդակության համար
+              </h3>
+            </div>
 
-          <div className="uplayAbilitiesCard">
-            <img className="uplayIcons" src="public/kids_icon.svg" alt="" />
-            <h3 className="abilitiesCardTitle">
-              Բովանդակության
-              <br /> տարիքային
-              <br /> վերահսկողություն
-            </h3>
-            <h3 className="abilitiesCardText">
-              Ծնողական վերահսկողություն անվտանգ
-              <br /> դիտման համար
-            </h3>
+            <div className="uplayAbilitiesCard">
+              <img className="uplayIcons" src="public/kids_icon.svg" alt="" />
+              <h3 className="abilitiesCardTitle">
+                Բովանդակության
+                <br /> տարիքային
+                <br /> վերահսկողություն
+              </h3>
+              <h3 className="abilitiesCardText">
+                Ծնողական վերահսկողություն անվտանգ
+                <br /> դիտման համար
+              </h3>
+            </div>
           </div>
         </div>
       </div>
