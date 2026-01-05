@@ -413,3 +413,112 @@ li {
   margin-left: 50px;
   font-size: 20px;
 }
+
+.buyBtn {
+  background-color: #beff00;
+  width: 415px;
+  height: 48px;
+  border: none;
+  border-radius: 20px;
+  font-size: 20px;
+  margin-top: 30px;
+}
+
+.posterDiv {
+  background-image: url("../public/posters.webp");
+  width: 92.5;
+  height: 700px;
+  margin-top: 100px;
+  padding: 50px;
+}
+
+.bigTitle {
+  color: white;
+}
+
+.infoText {
+  color: rgb(167, 167, 167);
+}
+
+.infoTitle {
+  color: white;
+}
+
+.iconAndTextes {
+  display: flex;
+  gap: 20px;
+}
+
+.imgIcon {
+  width: 50px;
+  height: 50px;
+}
+
+.imgIcon2 {
+  width: 50px;
+  height: 50px;
+  margin-top: 30px;
+}
+
+.imgIcon3 {
+  width: 50px;
+  height: 50px;
+  margin-top: 10px;
+}
+
+.imgIcon4 {
+  width: 50px;
+  height: 50px;
+  margin-top: 50px;
+}
+
+.posterBigCard {
+  display: flex;
+  background-color: #232623;
+  width: 600px;
+  height: 670px;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0px 0px 50px 0px #232623;
+}
+
+.cardContent {
+  margin-top: 50px;
+  margin-left: 30px;
+}
+
+.tapys {
+  width: 58px;
+  height: 720px;
+}
+
+.multiDivaceDiv {
+  background-image: url("../public/multi_device_bg.webp");
+  background-position: 100%;
+  width: 100%;
+  height: 700px;
+  margin-top: 100px;
+}
+
+.multiTitle {
+  color: white;
+}
+
+.multiText {
+  color: rgb(167, 167, 167);
+}
+
+.multiContent {
+  padding-top: 250px;
+  padding-left: 30px;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+}
+
+.marginBtn {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #232623;
+  cursor: pointer;
+}

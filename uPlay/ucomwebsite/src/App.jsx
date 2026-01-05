@@ -167,6 +167,130 @@ function App() {
             <img className="cardImg2-1" src="public/uplayOnphone.webp" alt="" />
           </div>
         </div>
+
+        <div className="uplayCard1">
+          <div className="cardPart1">
+            <img className="cardImg" src="public/tv_box.webp" alt="" />
+          </div>
+          <div className="cardPart2">
+            <h1 className="cardTitle">
+              Android սարք բարձրակարգ
+              <br /> ժամանցի համար
+            </h1>
+            <p className="cardText1">
+              <b>
+                Սովորական հեռուստացույցը դարձրեք սմարթ՝ մեկ
+                <br /> սարքով
+              </b>
+            </p>
+            <ul className="cardText2">
+              <li>Նրբաճաշակ և կոմպակտ դիզայն</li>
+              <li>
+                Ակնթարթային միացում և սահուն նավիգացիա Android <br /> համակարգի
+                շնորհիվ
+              </li>
+              <li>Ձայնային հեռակառավարման վահանակ</li>
+              <li>
+                Պատկերի և ձայնի բարձր որակ՝ 4K և Dolby Vision <br />{" "}
+                տեխնոլոգիաներով
+              </li>
+              <li>YouTube և Netflix հավելվածների հասանելիություն</li>
+            </ul>
+            <button className="buyBtn">
+              <b>Գնել</b>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div className="posterDiv">
+        <div className="posterBigCard">
+          <img className="tapys" src="public/tape.svg" alt="" />
+          <div className="cardContent">
+            <h1 className="bigTitle">
+              <b>
+                Հայկական և<br /> համաշխարհային
+                <br /> բազմազան
+                <br /> բովանդակություն
+              </b>
+            </h1>
+            <div className="iconAndTextes">
+              <img className="imgIcon" src="public/live_green.png" alt="" />
+              <div className="contentText">
+                <h2 className="infoTitle">
+                  <b>200+ հեռուստաալիք</b>
+                </h2>
+                <p className="infoText">
+                  <b>Թեմատիկ փաթեթներ</b>
+                </p>
+              </div>
+            </div>
+            <div className="iconAndTextes">
+              <img className="imgIcon2" src="public/vod_green.png" alt="" />
+              <div className="contentText">
+                <h2 className="infoTitle">
+                  <b>Հարուստ տեսադարան(VoD)</b>
+                </h2>
+                <p className="infoText">
+                  <b>
+                    Լավագույն ֆիլմեր, սիրված
+                    <br /> սերիալներ,բազմաժանր հաղորդումներ
+                    <br /> յուրաքանչյուրի համար
+                  </b>
+                </p>
+              </div>
+            </div>
+            <div className="iconAndTextes">
+              <img className="imgIcon3" src="public/syncing_green.png" alt="" />
+              <div className="contentText">
+                <h2 className="infoTitle">
+                  <b>Թոփ հարթակներ</b>
+                </h2>
+                <p className="infoText">
+                  <b>
+                    YouTube, Netflix և այլ հավելվածների
+                    <br /> հասանելիություն
+                  </b>
+                </p>
+              </div>
+            </div>
+            <div className="iconAndTextes">
+              <img className="imgIcon4" src="public/armflix_green.png" alt="" />
+              <div className="contentText">
+                <h2 className="infoTitle">
+                  <b>
+                    Բացառիկ
+                    <br /> համագործակցություն Armflix-ի
+                    <br /> հետ
+                  </b>
+                </h2>
+                <p className="infoText">
+                  <b>
+                    Հասանելիություն հայկական ֆիլմերի
+                    <br /> ամենամեծ հարթակի բովանդակությանը
+                  </b>
+                </p>
+              </div>
+            </div>
+          </div>
+          <img className="tapys" src="public/tape.svg" alt="" />
+        </div>
+      </div>
+      <div className="multiDivaceDiv">
+        <div className="multiContent">
+          <h1 className="multiTitle">
+            <b>Միաժամանակյա դիտում</b>
+          </h1>
+          <p className="multiText">
+            <b>
+              Հայաստանի ամբողջ տարածքում մուտք գործեք Uplay հարթակ և <br />{" "}
+              վայելեք միաժամանակյա դիտման հնարավորությունը մինչև 5 <br />
+              սարքավորմամբ (հեռուստացույց, սմարթֆոն, պլանշետ կամ նոթբուք)
+            </b>
+          </p>
+          <button className="joinBtn marginBtn">
+            <b>Միանալ</b>
+          </button>
+        </div>
       </div>
     </>
   );
