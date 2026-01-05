@@ -78,6 +78,41 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="content">
+        <div className="contentImgs">
+          <img className="newYearImg" src="public/contentImg.webp" alt="" />
+          <div className="family">
+            <p className="familyText">
+              <b>
+                Բացահայտե՛ք{" "}
+                <span className="familyTextSpan">
+                  ապագայի <br /> հեռուստատեսությունը
+                </span>
+              </b>
+            </p>
+            <p className="familyText2">
+              <b>
+                {" "}
+                Ժամանցի նոր փորձառություն
+                <br />
+                <span className="familyTextSpan">Ucom-ից</span>
+              </b>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="contentVideo">
+        <div className="videoTitle">
+          <h1 className="videoBigTitle">Ինչու ընտրել Uplay` դիտեք այստեղ</h1>
+          <p className="videoSmallTitle">
+            Անցում կատարեք թիվի և մեդիա հարթակին, վայելեք Ձեր սիրելի ֆիլմերն ու
+            հեռուստածրագրերը
+          </p>
+        </div>
+        <div className="video">
+          <iframe width="1240" height="698" src="https://www.youtube.com/embed/35OLUSX4x0I" title="Ucom | UPlay_Arm_FHD" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
     </>
   );
 }

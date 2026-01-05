@@ -3,8 +3,8 @@
   padding: 0px;
 }
 
-body{
-    background-color: #232623;
+body {
+  background-color: #232623;
 }
 
 .part1-textes {
@@ -88,7 +88,7 @@ body{
 .part2 {
   display: flex;
   gap: 20px;
-}   
+}
 
 #logo {
   width: 100px;
@@ -283,4 +283,72 @@ body{
   justify-content: space-between;
   padding-left: 10px;
   padding-right: 10px;
+}
+
+.newYearImg {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.familyImg {
+  width: 100%;
+  margin: 0px;
+}
+
+.contentImgs {
+  margin: 0px;
+}
+
+.family {
+  background-image: url("./public/familyImg.webp");
+  background-size: 110%;
+  height: 500px;
+  background-repeat: no-repeat;
+}
+
+.familyTextSpan {
+  color: #beff00;
+}
+
+.familyText {
+  color: white;
+  font-size: 40px;
+  text-align: center;
+  width: 550px;
+}
+
+.familyText2 {
+  color: white;
+  font-size: 25px;
+  text-align: center;
+  width: 550px;
+}
+
+.family {
+  padding-top: 100px;
+  padding-left: 100px;
+  height: 410px;
+}
+
+.videoBigTitle {
+  color: white;
+  font-size: 40px;
+}
+
+.videoSmallTitle {
+  color: rgb(167, 167, 167);
+  font-size: 20px;
+}
+
+.contentVideo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.videoTitle{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    margin-right: 320px;
 }
