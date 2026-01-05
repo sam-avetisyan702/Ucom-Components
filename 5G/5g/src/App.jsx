@@ -557,8 +557,22 @@ function App() {
           </div>
         </div>
         <div className="buttons2">
-          <button className="faqBtn"><b>Հաճախ տրվող հարցեր</b></button>
-          <button className="conditionsBtn"><b>Պայմաններ</b></button>
+          <button className="faqBtn">
+            <b>Հաճախ տրվող հարցեր</b>
+          </button>
+          <button className="conditionsBtn">
+            <b>Պայմաններ</b>
+          </button>
+        </div>
+        <div className="faqDivs">
+          <div className="faqCard">
+            <div className="faqPart1">
+              <p className="faqText"><b>Ի՞նչ է 5G ցանցը</b></p>
+            </div>
+            <div className="faqPart2">
+              <p className="faqText"><b>+</b></p>
+            </div>
+          </div>
         </div>
       </div>
     </>
