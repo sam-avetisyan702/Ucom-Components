@@ -573,6 +573,14 @@ function App() {
               <p className="faqText"><b>+</b></p>
             </div>
           </div>
+          <div className="faqCard2">
+            <div className="faqPart1">
+              <p className="faqText"><b>Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։</b></p>
+            </div>
+            <div className="faqPart2">
+              <p className="faqText"><b>+</b></p>
+            </div>
+          </div>
         </div>
       </div>
     </>
