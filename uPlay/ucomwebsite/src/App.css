@@ -522,3 +522,43 @@ li {
   color: #232623;
   cursor: pointer;
 }
+
+.abilitiTitle {
+  color: white;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.uplayAbilities {
+  background-color: #000;
+}
+
+.abilitiTitle2 {
+  color: rgb(167, 167, 167);
+  text-align: center;
+}
+
+.uplayAbilitiesCard {
+  width: 385px;
+  height: 269px;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px 0px rgb(167, 167, 167);
+}
+
+.abilitiesCardTitle {
+  color: white;
+  margin-top: 70px;
+  margin-left: 30px;
+}
+
+.abilitiesCardText {
+  color: rgb(167, 167, 167);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-left: 30px;
+}
+
+.uplayIcons {
+  margin-left: 30px;
+  position: relative;
+  top: 65px;
+}
