@@ -567,18 +567,53 @@ function App() {
         <div className="faqDivs">
           <div className="faqCard">
             <div className="faqPart1">
-              <p className="faqText"><b>Ի՞նչ է 5G ցանցը</b></p>
+              <p className="faqText">
+                <b>Ի՞նչ է 5G ցանցը</b>
+              </p>
             </div>
             <div className="faqPart2">
-              <p className="faqText"><b>+</b></p>
+              <p className="faqText">
+                <b>+</b>
+              </p>
             </div>
           </div>
           <div className="faqCard2">
             <div className="faqPart1">
-              <p className="faqText"><b>Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։</b></p>
+              <p className="faqText">
+                <b>Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։</b>
+              </p>
             </div>
             <div className="faqPart2">
-              <p className="faqText"><b>+</b></p>
+              <p className="faqText">
+                <b>+</b>
+              </p>
+            </div>
+          </div>
+          <div className="faqCard">
+            <div className="faqPart1">
+              <p className="faqText">
+                <b>
+                  Ո՞ր սակագնային պլանների բաժանորդները կարող են միանալ 5G
+                  ցանցին:
+                </b>
+              </p>
+            </div>
+            <div className="faqPart2">
+              <p className="faqText">
+                <b>+</b>
+              </p>
+            </div>
+          </div>
+          <div className="faqCard2">
+            <div className="faqPart1">
+              <p className="faqText">
+                <b>Ո՞րն է 4G և 5G ցանցերի տարբերությունը։</b>
+              </p>
+            </div>
+            <div className="faqPart2">
+              <p className="faqText">
+                <b>+</b>
+              </p>
             </div>
           </div>
         </div>
