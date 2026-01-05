@@ -360,6 +360,15 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="availabelForAll">
+        <div className="availabelCardPart1">
+          <h1 className="availabelTitle">Հասանելի բոլորին</h1>
+          <p className="availabelText">
+            <b>Հարթակ, որտեղ բոլորը կարող են գտնել իրենցը</b>
+          </p>
+          <img className="users" src="public/user_icons.svg" alt="" />
+        </div>
+      </div>
     </>
   );
 }
