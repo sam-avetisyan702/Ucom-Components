@@ -404,7 +404,24 @@ function App() {
             </p>
           </div>
           <div className="joinUsCardPart2">
-            <p className="joinText2"><ins>Միանալ</ins></p>
+            <p className="joinText2">
+              <ins>Միանալ</ins>
+            </p>
+          </div>
+        </div>
+
+        <div className="joinUsCard">
+          <div className="joinUsCardPart1">
+            <img className="user_icon" src="public/users.svg" alt="" />
+            <h2 className="joinTitle">Եթե դեռ չեք միացել Uplay-ին</h2>
+            <p className="joinText">
+              <b>Ընտրեք Ձեր փաթեթը և վայելեք ժամանցային լավագույն հարթակը</b>
+            </p>
+          </div>
+          <div className="joinUsCardPart2">
+            <p className="joinText2">
+              <ins>Միանալ</ins>
+            </p>
           </div>
         </div>
       </div>
