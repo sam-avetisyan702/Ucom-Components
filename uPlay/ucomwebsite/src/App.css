@@ -367,3 +367,29 @@ body {
   margin-top: 30px;
   margin-bottom: 10px;
 }
+
+.cardTitle {
+  color: white;
+  font-size: 40px;
+}
+
+.cardText1 {
+  color: white;
+}
+
+.cardText2 {
+  margin-top: 10px;
+  color: rgb(167, 167, 167);
+}
+
+.uplayCard1{
+    display: flex;
+}
+
+.cardPart2{
+    margin-top: 100px;
+}
+
+.cardImg{
+    width: 700px;
+}

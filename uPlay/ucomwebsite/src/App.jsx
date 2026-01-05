@@ -123,11 +123,32 @@ function App() {
         </div>
         <div className="videoButtons">
           <p className="videoBtnText">Պատրա՞ստ եք փորձել նորը</p>
-          <button className="joinBtn"><b>Միանալ</b></button>
+          <button className="joinBtn">
+            <b>Միանալ</b>
+          </button>
         </div>
       </div>
       <div className="uplayInfo">
-        
+        <div className="uplayCard1">
+          <div className="cardPart1">
+            <img className="cardImg" src="public/tv.webp" alt="" />
+          </div>
+          <div className="cardPart2">
+            <h1 className="cardTitle">
+              Ժամանակակից և պարզ
+              <br /> ինտերֆեյս
+            </h1>
+            <p className="cardText1">
+              <b>Նոր դիզայն՝ ստեղծված Ձեր հարմարավետության համար</b>
+            </p>
+            <p className="cardText2">
+              <b>
+                Ինտուիտիվ մենյու, արագ որոնման հնարավորություն,
+                <br /> անհատականացված առաջարկներ լավագույն ժամանցի համար։
+              </b>
+            </p>
+          </div>
+        </div>
       </div>
     </>
   );
