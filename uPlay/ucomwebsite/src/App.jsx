@@ -368,6 +368,23 @@ function App() {
           </p>
           <img className="users" src="public/user_icons.svg" alt="" />
         </div>
+        <div className="availabelPart2">
+          <ul>
+            <li className="greenAndWhiteTextes">
+              <span className="familyTextSpan">Բաց է</span> ինչպես Ucom, այնպես
+              էլ ոչ Ucom <br />{" "}
+              <span className="familyTextSpan"> բաժանորդների համար</span>
+            </li>
+            <li className="greenAndWhiteTextes">
+              Արագ միացում և TV սարքի <br /> ակտիվացման{" "}
+              <span className="familyTextSpan">պարզ գործընթաց</span>
+            </li>
+            <li className="greenAndWhiteTextes">
+              <span className="familyTextSpan">Հասանելի է</span> ցանկացած ինտերնետ
+              <br /> հասանելիության առկայության դեպքում
+            </li>
+          </ul>
+        </div>
       </div>
     </>
   );
