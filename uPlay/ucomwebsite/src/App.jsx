@@ -380,10 +380,32 @@ function App() {
               <span className="familyTextSpan">պարզ գործընթաց</span>
             </li>
             <li className="greenAndWhiteTextes">
-              <span className="familyTextSpan">Հասանելի է</span> ցանկացած ինտերնետ
+              <span className="familyTextSpan">Հասանելի է</span> ցանկացած
+              ինտերնետ
               <br /> հասանելիության առկայության դեպքում
             </li>
           </ul>
+        </div>
+      </div>
+      <div className="joinUsCards">
+        <h1 className="joinUsTitle">Միացե՛ք մեզ</h1>
+        <div className="joinUsCard">
+          <div className="joinUsCardPart1">
+            <img className="user_icon" src="public/user_star.svg" alt="" />
+            <h2 className="joinTitle">
+              Արդեն օգտվո՞ւմ եք Ucom-ի թիվի ծառայությունից
+            </h2>
+            <p className="joinText">
+              <b>
+                Ձեր հեռուստատեսային ծառայությունն ավտոմատ կերպով կթարմացվի
+                Uplay-ի: <br /> Ցանկանո՞ւմ եք բացահայտել ժամանցի նոր հորիզոններ։
+                Ակտիվացրեք մեր <br /> ընդլայնված Uplay հարթակը:
+              </b>
+            </p>
+          </div>
+          <div className="joinUsCardPart2">
+            <p className="joinText2"><ins>Միանալ</ins></p>
+          </div>
         </div>
       </div>
     </>
