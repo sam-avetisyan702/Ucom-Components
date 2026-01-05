@@ -787,3 +787,13 @@
   text-align: center;
   font-size: 25px;
 }
+
+.stepPhone{
+  border-radius: 50px;
+}
+
+.steps{
+  display: flex;
+  justify-content: space-between;
+  padding: 200px;
+}

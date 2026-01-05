@@ -546,6 +546,16 @@ function App() {
             <br /> սմարթֆոնիդ կարգավորումները
           </h1>
         </div>
+        <div className="activationSteps">
+          <div className="steps">
+            <div className="stepPart1">
+              <img className="stepPhone" src="public/stepImg.png" alt="" />
+            </div>
+            <div className="stepTextes">
+              <img src="public/steps.png" alt="" />
+            </div>
+          </div>
+        </div>
       </div>
     </>
   );
