@@ -287,6 +287,7 @@
   background-image: url("../public/greenandblackBG.webp");
   margin-top: 20px;
   width: 100%;
+  height: 8600px;
 }
 
 .tryText {
@@ -858,12 +859,118 @@
   margin-top: 10px;
 }
 
-
-.faqDivs{
+.faqDivs {
   display: flex;
   justify-content: center;
   flex-direction: column;
   gap: 20px;
   align-items: center;
   margin-top: 100px;
+}
+
+.footerPart1 {
+  width: 300px;
+  height: 360px;
+  background-color: #181818;
+  border-radius: 20px;
+  margin: 20px;
+  margin-top: 50px;
+}
+
+.callText {
+  color: gray;
+  font-size: 11px;
+  margin: 15px;
+}
+
+.phoneNumberText {
+  display: flex;
+  gap: 10px;
+  margin: 15px;
+  font-size: 14px;
+}
+
+.number {
+  margin-top: 5px;
+}
+
+.fa-envelope {
+  margin-top: 5px;
+}
+
+.ftpt1Textes {
+  padding: 10px;
+}
+
+.fa-location-dot {
+  margin-top: 7px;
+}
+
+.setionsTextes {
+  font-size: 13px;
+}
+
+footer {
+  display: flex;
+  background-color: #232623;
+  width: 99.2%;
+  padding: 5px;
+}
+
+.footerpart2 {
+  display: flex;
+  margin-top: 50px;
+  margin-left: 10px;
+  color: white;
+}
+
+.footerpart3 {
+  display: flex;
+  margin-top: 50px;
+  color: white;
+}
+
+.footerpart4 {
+  display: flex;
+  margin-top: 50px;
+  margin-left: 10px;
+  color: white;
+}
+
+.setionsTextes {
+  font-size: 10px;
+}
+
+.ucomAppLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.appText {
+  color: white;
+  font-size: 12px;
+}
+
+.qr {
+  width: 64px;
+  height: 64px;
+}
+
+.app {
+  display: flex;
+  gap: 10px;
+}
+
+.ggPlandAppSt {
+  display: flex;
+}
+
+.iconsImgs {
+  margin-left: 100px;
+}
+
+.appsDiv{
+  margin-top: 30px;
+  margin-left: 100px;
 }
