@@ -309,9 +309,7 @@ function App() {
             </h3>
             <h3 className="abilitiesCardText">Catch-up մինչև 7 օր</h3>
           </div>
-        </div>
 
-        <div className="uplayAbilitiesCards">
           <div className="uplayAbilitiesCard">
             <img className="uplayIcons" src="public/profile_icon.svg" alt="" />
             <h3 className="abilitiesCardTitle">
@@ -322,6 +320,15 @@ function App() {
               <br />
               Uplay հարթակ 5 տարբեր
               <br /> սարքավորումներով
+            </h3>
+          </div>
+
+          <div className="uplayAbilitiesCard">
+            <img className="uplayIcons" src="public/content_icon.svg" alt="" />
+            <h3 className="abilitiesCardTitle">Ճկուն փաթեթներ</h3>
+            <h3 className="abilitiesCardText">
+              Ընտրեք և վճարեք միայն Ձեր
+              <br /> նախընտրած բովանդակության համար
             </h3>
           </div>
         </div>
