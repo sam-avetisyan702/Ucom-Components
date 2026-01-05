@@ -149,6 +149,24 @@ function App() {
             </p>
           </div>
         </div>
+
+        <div className="uplayCard1">
+          <div className="cardPart2-1">
+            <h1 className="cardTitle">
+              <b>
+                <span className="familyTextSpan">Uplay՝</span> ամենուր Ձեզ հետ
+              </b>
+            </h1>
+            <ul className="cardText2">
+              <li>Նոր դիզայն՝ ստեղծված Ձեր հարմարավետության համար</li>
+              <li>Շարունակեք դիտումը տարբեր սարքերով</li>
+              <li>Ներբեռնեք ֆիլմերն օֆլայն դիտման համար</li>
+            </ul>
+          </div>
+          <div className="cardPart2-1Div">
+            <img className="cardImg2-1" src="public/uplayOnphone.webp" alt="" />
+          </div>
+        </div>
       </div>
     </>
   );
