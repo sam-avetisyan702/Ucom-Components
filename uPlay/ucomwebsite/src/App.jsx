@@ -389,39 +389,65 @@ function App() {
       </div>
       <div className="joinUsCards">
         <h1 className="joinUsTitle">Միացե՛ք մեզ</h1>
-        <div className="joinUsCard">
-          <div className="joinUsCardPart1">
-            <img className="user_icon" src="public/user_star.svg" alt="" />
-            <h2 className="joinTitle">
-              Արդեն օգտվո՞ւմ եք Ucom-ի թիվի ծառայությունից
-            </h2>
-            <p className="joinText">
-              <b>
-                Ձեր հեռուստատեսային ծառայությունն ավտոմատ կերպով կթարմացվի
-                Uplay-ի: <br /> Ցանկանո՞ւմ եք բացահայտել ժամանցի նոր հորիզոններ։
-                Ակտիվացրեք մեր <br /> ընդլայնված Uplay հարթակը:
-              </b>
-            </p>
+        <div className="joinUsCardsFlex">
+          <div className="joinUsCard">
+            <div className="joinUsCardPart1">
+              <img className="user_icon" src="public/user_star.svg" alt="" />
+              <h2 className="joinTitle">
+                Արդեն օգտվո՞ւմ եք Ucom-ի թիվի ծառայությունից
+              </h2>
+              <p className="joinText">
+                <b>
+                  Ձեր հեռուստատեսային ծառայությունն ավտոմատ կերպով կթարմացվի
+                  Uplay-ի: <br /> Ցանկանո՞ւմ եք բացահայտել ժամանցի նոր
+                  հորիզոններ։ Ակտիվացրեք մեր <br /> ընդլայնված Uplay հարթակը:
+                </b>
+              </p>
+            </div>
+            <div className="joinUsCardPart2">
+              <p className="joinText2">
+                <ins>Միանալ</ins>
+              </p>
+            </div>
           </div>
-          <div className="joinUsCardPart2">
-            <p className="joinText2">
-              <ins>Միանալ</ins>
-            </p>
-          </div>
-        </div>
 
-        <div className="joinUsCard">
-          <div className="joinUsCardPart1">
-            <img className="user_icon" src="public/users.svg" alt="" />
-            <h2 className="joinTitle">Եթե դեռ չեք միացել Uplay-ին</h2>
-            <p className="joinText">
-              <b>Ընտրեք Ձեր փաթեթը և վայելեք ժամանցային լավագույն հարթակը</b>
-            </p>
+          <div className="joinUsCard">
+            <div className="joinUsCardPart1">
+              <img className="user_icon" src="public/users.svg" alt="" />
+              <h2 className="joinTitle">Եթե դեռ չեք միացել Uplay-ին</h2>
+              <p className="joinText">
+                <b>Ընտրեք Ձեր փաթեթը և վայելեք ժամանցային լավագույն հարթակը</b>
+              </p>
+            </div>
+            <div className="joinUsCardPart2">
+              <p className="joinText2">
+                <ins>Միանալ</ins>
+              </p>
+            </div>
           </div>
-          <div className="joinUsCardPart2">
-            <p className="joinText2">
-              <ins>Միանալ</ins>
-            </p>
+
+          <div className="joinUsCard">
+            <div className="joinUsCardPart1">
+              <img
+                className="user_icon"
+                src="public/user_question.svg"
+                alt=""
+              />
+              <h2 className="joinTitle">
+                Ցանկանո՞ւմ եք ձեռք բերել թիվի սարքավորում՝
+              </h2>
+              <p className="joinText">
+                <b>
+                  <span className="bigSpan">Ունե՞ք այլ հարցեր՝</span> <br />{" "}
+                  Լրացրեք Ձեր տվյալները և մենք կապ կհաստատենք Ձեզ հետ
+                </b>
+              </p>
+            </div>
+            <div className="joinUsCardPart2">
+              <p className="joinText2">
+                <ins>Միանալ</ins>
+              </p>
+            </div>
           </div>
         </div>
       </div>
