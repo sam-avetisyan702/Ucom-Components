@@ -616,6 +616,21 @@ function App() {
               </p>
             </div>
           </div>
+          <div className="faqCard">
+            <div className="faqPart1">
+              <p className="faqText">
+                <b>
+                  Անհրաժե՞շտ է արդյոք ունենալ հատուկ SIM քարտ 5G ցանցին միանալու
+                  համար։
+                </b>
+              </p>
+            </div>
+            <div className="faqPart2">
+              <p className="faqText">
+                <b>+</b>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </>
