@@ -293,13 +293,36 @@ function App() {
         </div>
       </div>
       <div className="uplayAbilities">
-        <h1 className="abilitiTitle">Ժամանակակից լուծումներ ամբողջ ընտանիքի համար</h1>
-        <h4 className="abilitiTitle2">Հեռուստատեսության նոր ձևաչափ, որը կփոխի ժամանցի մասին Ձեր պատկերացումները</h4>
+        <h1 className="abilitiTitle">
+          Ժամանակակից լուծումներ ամբողջ ընտանիքի համար
+        </h1>
+        <h4 className="abilitiTitle2">
+          Հեռուստատեսության նոր ձևաչափ, որը կփոխի ժամանցի մասին Ձեր
+          պատկերացումները
+        </h4>
         <div className="uplayAbilitiesCards">
           <div className="uplayAbilitiesCard">
             <img className="uplayIcons" src="public/catchup_icon.svg" alt="" />
-            <h3 className="abilitiesCardTitle">Հաղորդումները դիտեք<br /> Ձեզ հարմար ժամանակ</h3>
+            <h3 className="abilitiesCardTitle">
+              Հաղորդումները դիտեք
+              <br /> Ձեզ հարմար ժամանակ
+            </h3>
             <h3 className="abilitiesCardText">Catch-up մինչև 7 օր</h3>
+          </div>
+        </div>
+
+        <div className="uplayAbilitiesCards">
+          <div className="uplayAbilitiesCard">
+            <img className="uplayIcons" src="public/profile_icon.svg" alt="" />
+            <h3 className="abilitiesCardTitle">
+              1 բաժանորդագրություն 5 <br /> սարքավորում
+            </h3>
+            <h3 className="abilitiesCardText">
+              Միևնույն օգտահաշվով մուտք գործեք
+              <br />
+              Uplay հարթակ 5 տարբեր
+              <br /> սարքավորումներով
+            </h3>
           </div>
         </div>
       </div>
