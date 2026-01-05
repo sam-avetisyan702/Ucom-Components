@@ -556,6 +556,10 @@ function App() {
             </div>
           </div>
         </div>
+        <div className="buttons2">
+          <button className="faqBtn"><b>Հաճախ տրվող հարցեր</b></button>
+          <button className="conditionsBtn"><b>Պայմաններ</b></button>
+        </div>
       </div>
     </>
   );

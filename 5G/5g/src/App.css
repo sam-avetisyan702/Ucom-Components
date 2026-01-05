@@ -340,7 +340,7 @@
   left: 0px;
   width: 619px;
   height: 474px;
-  animation: goRight 3s;
+  animation: goRight 2s;
 }
 
 @keyframes goRight {
@@ -359,7 +359,7 @@
   right: 0px;
   width: 619px;
   height: 474px;
-  animation: goLeft 3s;
+  animation: goLeft 2s;
 }
 
 @keyframes goLeft {
@@ -764,36 +764,69 @@
   margin: 100px;
 }
 
-.title1{
+.title1 {
   color: white;
   font-size: 40px;
 }
 
-.connectTitle{
+.connectTitle {
   display: flex;
   justify-content: center;
   margin-top: 100px;
   gap: 30px;
 }
 
-.smallLogo5G{
+.smallLogo5G {
   width: 103px;
   height: 45px;
   margin-top: 15px;
 }
 
-.smallTitle{
+.smallTitle {
   color: white;
   text-align: center;
   font-size: 25px;
 }
 
-.stepPhone{
+.stepPhone {
   border-radius: 50px;
 }
 
-.steps{
+.steps {
   display: flex;
   justify-content: space-between;
   padding: 200px;
+}
+
+.faqBtn {
+  background: linear-gradient(90deg, #57b179, #2a6493);
+  width: 542px;
+  height: 84px;
+  border-radius: 20px;
+  font-size: 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+  border: none;
+}
+
+.conditionsBtn {
+  color: #fff;
+  border-radius: 20px;
+  height: 86px;
+  width: 542px;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  padding: 2px;
+  background: linear-gradient(90deg, #57b179, #2a6493);
+  border-radius: 20px;
+  position: relative;
+  bottom: 1px;
+  font-size: 30px;
+}
+
+.buttons2{
+  display: flex;
+  justify-content: space-between;
+  padding-left: 200px;
+  padding-right: 200px;
 }
