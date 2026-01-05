@@ -331,6 +331,19 @@ function App() {
               <br /> նախընտրած բովանդակության համար
             </h3>
           </div>
+
+          <div className="uplayAbilitiesCard">
+            <img className="uplayIcons" src="public/kids_icon.svg" alt="" />
+            <h3 className="abilitiesCardTitle">
+              Բովանդակության
+              <br /> տարիքային
+              <br /> վերահսկողություն
+            </h3>
+            <h3 className="abilitiesCardText">
+              Ծնողական վերահսկողություն անվտանգ
+              <br /> դիտման համար
+            </h3>
+          </div>
         </div>
       </div>
     </>
