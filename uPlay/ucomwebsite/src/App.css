@@ -744,12 +744,12 @@ li {
   color: white;
 }
 
-.faqTitle2{
+.faqTitle2 {
   color: rgb(167, 167, 167);
   margin-top: 12px;
 }
 
-.faqTitleDiv{
+.faqTitleDiv {
   display: flex;
   justify-content: space-between;
   padding-left: 50px;
@@ -757,19 +757,19 @@ li {
   padding-bottom: 50px;
 }
 
-.faqDiv{
+.faqDiv {
   background-color: #000;
 }
 
-.faqText{
+.faqText {
   color: white;
 }
 
-.fa-angle-right{
+.fa-angle-right {
   color: white;
 }
 
-.faqCard1{
+.faqCard1 {
   background-color: #121516;
   display: flex;
   justify-content: space-between;
@@ -778,6 +778,11 @@ li {
   width: 1240px;
 }
 
-.faqCard2{
+.faqCard2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  width: 1240px;
   background-color: #232623;
 }

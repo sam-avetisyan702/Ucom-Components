@@ -499,8 +499,18 @@ function App() {
         <div className="faqCards">
           <div className="faqCard1">
             <p className="faqText">
-              <b>Ինչպե՞ս սկսեմ օգտվել նոր թիվի և մեդիա հարթակից, եթե ունեմ գործող
-              թիվի ծառայություն UCOM-ից։</b>
+              <b>
+                Ինչպե՞ս սկսեմ օգտվել նոր թիվի և մեդիա հարթակից, եթե ունեմ գործող
+                թիվի ծառայություն UCOM-ից։
+              </b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+          <div className="faqCard2">
+            <p className="faqText">
+              <b>
+                Ի՞նչ պայմաններով է գործում բաժանորդագրությունը ֆիլմերին նոր թիվի և մեդիա հարթակում։
+              </b>
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
