@@ -486,8 +486,24 @@ function App() {
       </div>
       <div className="faqDiv">
         <div className="faqTitleDiv">
-          <h1 className="faqTitle1"><b>Հաճախ տրվող հարցեր</b></h1>
-          <h3 className="faqTitle2">Լրացուցիչ հարցերի համար <b><ins>Հետադարձ կապ</ins></b></h3>
+          <h1 className="faqTitle1">
+            <b>Հաճախ տրվող հարցեր</b>
+          </h1>
+          <h3 className="faqTitle2">
+            Լրացուցիչ հարցերի համար{" "}
+            <b>
+              <ins>Հետադարձ կապ</ins>
+            </b>
+          </h3>
+        </div>
+        <div className="faqCards">
+          <div className="faqCard1">
+            <p className="faqText">
+              <b>Ինչպե՞ս սկսեմ օգտվել նոր թիվի և մեդիա հարթակից, եթե ունեմ գործող
+              թիվի ծառայություն UCOM-ից։</b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
         </div>
       </div>
     </>
