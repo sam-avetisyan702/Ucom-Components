@@ -690,3 +690,45 @@ li {
   margin-top: 50px;
   gap: 50px;
 }
+
+.howDwApp {
+  background-color: #000;
+}
+
+.howDwTitle {
+  color: white;
+}
+
+.howDwText {
+  color: rgb(167, 167, 167);
+}
+
+.appBtn{
+  width: 320px;
+  height: 96px;
+  background-color: #1B2023;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.appBtnImg1{
+  width: 237px;
+  height: 57px;
+  margin-top: 20px;
+}
+
+.appBtnImg2{
+  width: 237px;
+  margin-top: 10px;
+}
+
+.appButtons{
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.howDwApp{
+  padding: 50px;
+}

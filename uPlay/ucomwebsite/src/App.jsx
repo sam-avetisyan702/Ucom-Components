@@ -472,6 +472,18 @@ function App() {
           ></iframe>
         </div>
       </div>
+      <div className="howDwApp">
+        <h1 className="howDwTitle">Ինչպե՞ս ներբեռնել</h1>
+        <p className="howDwText">Ներբեռեք Uplay Armenia հավելվածը</p>
+        <div className="appButtons">
+          <div className="appBtn">
+            <img className="appBtnImg1" src="public/play_market.svg" alt="" />
+          </div>
+          <div className="appBtn">
+            <img className="appBtnImg2" src="public/app_store.svg" alt="" />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
