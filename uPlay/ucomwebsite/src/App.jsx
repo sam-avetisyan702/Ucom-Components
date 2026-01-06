@@ -525,6 +525,15 @@ function App() {
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
+
+          <div className="faqCard2">
+            <p className="faqText">
+              <b>
+                Ինչպե՞ս օգտվեմ վահանակից նոր հարթակում։
+              </b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
         </div>
       </div>
     </>
