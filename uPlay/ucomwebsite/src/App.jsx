@@ -553,6 +553,13 @@ function App() {
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
+
+          <div className="faqCard2">
+            <p className="faqText">
+              <b>Ինչպես ներբեռնել Uplay Armenia հավելվածը Samsung Smart TV-ներով (2023 կամ ավելի նոր մոդելներ)</b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
         </div>
       </div>
     </>
