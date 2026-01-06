@@ -506,10 +506,21 @@ function App() {
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
+
           <div className="faqCard2">
             <p className="faqText">
               <b>
-                Ի՞նչ պայմաններով է գործում բաժանորդագրությունը ֆիլմերին նոր թիվի և մեդիա հարթակում։
+                Ի՞նչ պայմաններով է գործում բաժանորդագրությունը ֆիլմերին նոր թիվի
+                և մեդիա հարթակում։
+              </b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+
+          <div className="faqCard1">
+            <p className="faqText">
+              <b>
+                Հասանելի՞ են արդյոք թիվի ալիքները և Catch-up-ը նոր հարթակում։
               </b>
             </p>
             <i class="fa-solid fa-angle-right"></i>
