@@ -703,32 +703,60 @@ li {
   color: rgb(167, 167, 167);
 }
 
-.appBtn{
+.appBtn {
   width: 320px;
   height: 96px;
-  background-color: #1B2023;
+  background-color: #1b2023;
   border-radius: 20px;
   display: flex;
   justify-content: center;
+  transition: 0.3s;
 }
 
-.appBtnImg1{
+.appBtn:hover {
+  background-color: #232623;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.appBtnImg1 {
   width: 237px;
   height: 57px;
   margin-top: 20px;
 }
 
-.appBtnImg2{
+.appBtnImg2 {
   width: 237px;
   margin-top: 10px;
 }
 
-.appButtons{
+.appButtons {
   display: flex;
   gap: 50px;
   margin-top: 20px;
 }
 
-.howDwApp{
+.howDwApp {
   padding: 50px;
+}
+
+.faqTitle1 {
+  color: white;
+}
+
+.faqTitle2{
+  color: rgb(167, 167, 167);
+  margin-top: 12px;
+}
+
+.faqTitleDiv{
+  display: flex;
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-bottom: 50px;
+}
+
+.faqDiv{
+  background-color: #000;
 }

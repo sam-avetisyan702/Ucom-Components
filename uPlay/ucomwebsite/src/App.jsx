@@ -484,6 +484,12 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="faqDiv">
+        <div className="faqTitleDiv">
+          <h1 className="faqTitle1"><b>Հաճախ տրվող հարցեր</b></h1>
+          <h3 className="faqTitle2">Լրացուցիչ հարցերի համար <b><ins>Հետադարձ կապ</ins></b></h3>
+        </div>
+      </div>
     </>
   );
 }
