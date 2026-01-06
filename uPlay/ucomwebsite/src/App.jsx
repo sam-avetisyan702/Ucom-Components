@@ -556,7 +556,17 @@ function App() {
 
           <div className="faqCard2">
             <p className="faqText">
-              <b>Ինչպես ներբեռնել Uplay Armenia հավելվածը Samsung Smart TV-ներով (2023 կամ ավելի նոր մոդելներ)</b>
+              <b>
+                Ինչպես ներբեռնել Uplay Armenia հավելվածը Samsung Smart TV-ներով
+                (2023 կամ ավելի նոր մոդելներ)
+              </b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+
+          <div className="faqCard1">
+            <p className="faqText">
+              <b>Ինչպես ներբեռնել Uplay Armenia հավելվածը LG Smart TV-ով</b>
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>

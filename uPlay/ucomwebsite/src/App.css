@@ -752,8 +752,8 @@ li {
 .faqTitleDiv {
   display: flex;
   justify-content: space-between;
-  padding-left: 50px;
-  padding-right: 50px;
+  padding-left: 25px;
+  padding-right: 25px;
   padding-bottom: 50px;
 }
 
@@ -785,4 +785,10 @@ li {
   padding: 30px;
   width: 1240px;
   background-color: #232623;
+}
+
+.faqCards{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
 }
