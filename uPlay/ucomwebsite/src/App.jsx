@@ -546,6 +546,13 @@ function App() {
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
+
+          <div className="faqCard1">
+            <p className="faqText">
+              <b>Ինչպես ներբեռնել Uplay Armenia հավելվածը Android TV-ով</b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
         </div>
       </div>
     </>
