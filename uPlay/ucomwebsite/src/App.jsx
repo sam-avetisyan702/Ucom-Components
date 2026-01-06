@@ -451,6 +451,27 @@ function App() {
           </div>
         </div>
       </div>
+      <div className="contentVideo">
+        <div className="videoTitle">
+          <h1 className="videoBigTitle">Ինչու ընտրել Uplay` դիտեք այստեղ</h1>
+          <p className="videoSmallTitle">
+            Անցում կատարեք թիվի և մեդիա հարթակին, վայելեք Ձեր սիրելի ֆիլմերն ու
+            հեռուստածրագրերը
+          </p>
+        </div>
+        <div className="video">
+          <iframe
+            width="1240"
+            height="698"
+            src="https://www.youtube.com/embed/l3qaWb0cZf4"
+            title="Uplay օգտագործողի ուղեցույց | Uplay user guide"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
     </>
   );
 }
