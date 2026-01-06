@@ -535,8 +535,14 @@ function App() {
 
           <div className="faqCard1">
             <p className="faqText">
-              <b>Ինչպե՞ս ակտիվացնել Smart TV box սարքը։
-              </b>
+              <b>Ինչպե՞ս ակտիվացնել Smart TV box սարքը։</b>
+            </p>
+            <i class="fa-solid fa-angle-right"></i>
+          </div>
+
+          <div className="faqCard2">
+            <p className="faqText">
+              <b>Ինչպե՞ս Uplay-ում օգտվել YouTube հավելվածից։</b>
             </p>
             <i class="fa-solid fa-angle-right"></i>
           </div>
