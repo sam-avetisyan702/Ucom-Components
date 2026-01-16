@@ -68,7 +68,7 @@ function HomeMain() {
             </p>
           </div>
           <div className="btn">
-            <button className="joinBtn">
+            <button className="joinBtnLvlUp">
               <b>Միանալ</b>
             </button>
           </div>
@@ -113,16 +113,18 @@ function HomeMain() {
               <span className="uplayspan">Uplay հարթակում</span>
             </p>
           </div>
-          <div className="price">
-            <h1 className="priceText">4 000֏</h1>
-            <p className="more">
-              <b>Ավելին</b>
-            </p>
-          </div>
-          <div className="btn">
-            <button className="joinBtn">
-              <b>Միանալ</b>
-            </button>
+          <div className="priceAndText">
+            <div className="price2">
+              <h1 className="priceText">4 000֏</h1>
+              <p className="more">
+                <b>Ավելին</b>
+              </p>
+            </div>
+            <div className="btn">
+              <button className="joinBtnLvlUp2">
+                <b>Միանալ</b>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -174,16 +176,20 @@ function HomeMain() {
               <span className="uplayspan">Uplay հարթակում</span>
             </p>
           </div>
-          <div className="price2">
-            <h1 className="priceText">5 000֏</h1>
-            <p className="more">
-              <b>Ավելին</b>
-            </p>
-          </div>
-          <div className="btn">
-            <button className="joinBtn">
-              <b>Միանալ</b>
-            </button>
+          <div className="priceAndText2">
+            <div className="priceAndText">
+              <div className="price3">
+                <h1 className="priceText">5 000֏</h1>
+                <p className="more">
+                  <b>Ավելին</b>
+                </p>
+              </div>
+              <div className="btn">
+                <button className="joinBtnLvlUp3">
+                  <b>Միանալ</b>
+                </button>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -243,14 +249,14 @@ function HomeMain() {
               րոպե
             </p>
           </div>
-          <div className="price3">
+          <div className="price4LvlUp">
             <h1 className="priceText">12 500֏</h1>
             <p className="more">
               <b>Ավելին</b>
             </p>
           </div>
           <div className="btn">
-            <button className="joinBtn">
+            <button className="joinBtnLvlUp4">
               <b>Միանալ</b>
             </button>
           </div>
@@ -305,7 +311,7 @@ function HomeMain() {
           <p className="userText">Համարը Ucom-ի ցանց տեղափոխելն անվճար է</p>
         </div>
         <div className="buttons">
-          <button className="joinButton">
+          <button className="phoneNumberJoinButton">
             <b>Միանալ</b>
           </button>
           <button className="moreBtn">

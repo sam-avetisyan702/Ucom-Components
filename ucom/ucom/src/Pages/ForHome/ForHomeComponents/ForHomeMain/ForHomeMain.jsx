@@ -55,7 +55,7 @@ function ForHomeMain() {
               2 <span className="grayText">Super Sim</span>
             </p>
           </div>
-          <div className="cardBottomPart1">
+          <div className="cardBottomPart5">
             <div className="price1">
               <h1 className="priceText">8 000 ֏</h1>
               <p className="moreText">
@@ -112,7 +112,7 @@ function ForHomeMain() {
               2000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart2">
+          <div className="cardBottomPart6">
             <div className="price2">
               <h1 className="priceText">10 900 ֏</h1>
               <p className="moreText">
@@ -172,7 +172,7 @@ function ForHomeMain() {
               3000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart3">
+          <div className="cardBottomPart7">
             <div className="price3">
               <h1 className="priceText">12 500 ֏</h1>
               <p className="moreText">
@@ -234,7 +234,7 @@ function ForHomeMain() {
               6000 <span className="grayText">րոպե</span>
             </p>
           </div>
-          <div className="cardBottomPart4">
+          <div className="cardBottomPart8">
             <div className="price4">
               <h1 className="priceText">16 000 ֏</h1>
               <p className="moreText">
@@ -242,7 +242,7 @@ function ForHomeMain() {
               </p>
             </div>
             <div className="joinBtnDiv">
-              <button className="joinBtn">
+              <button className="joinBtn4">
                 <b>Միանալ</b>
               </button>
             </div>
@@ -284,7 +284,7 @@ function ForHomeMain() {
             <button className="moreDetailsBtn">Մանրամասն</button>
           </div>
           <div className="part2">
-            <img className="cardImgs" src="public/discounts.png" alt="" />
+            <img className="cardImgs" src="public/new-year-unity.png" alt="" />
           </div>
         </div>
         <div className="suggestionsCard">
@@ -321,7 +321,7 @@ function ForHomeMain() {
             <button className="moreDetailsBtn">Մանրամասն</button>
           </div>
           <div className="part2">
-            <img className="cardImgs" src="public/hand.png" alt="" />
+            <img className="cardImgs" src="public/hand2.png" alt="" />
           </div>
         </div>
         <div className="suggestionsCard">
@@ -338,13 +338,13 @@ function ForHomeMain() {
             <button className="moreDetailsBtn">Մանրամասն</button>
           </div>
           <div className="part2">
-            <img className="cardImgs" src="public/device.png" alt="" />
+            <img className="cardImgs" src="public/smart-uplay.png" alt="" />
           </div>
         </div>
       </div>
       <div className="unitySuperSim">
         <div className="simPart1">
-          <img className="simImg" src="public/ucomTypes.webp" alt="" />
+          <img className="simImg" src="public/twoSim.webp" alt="" />
         </div>
         <div className="simPart2">
           <h1 className="simTitle">Unity Super SIM</h1>
